@@ -1,0 +1,1340 @@
+{
+  "metadata": {
+    "file_name": "b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682",
+    "file_path": "C:\\Users\\pulak\\Downloads\\b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682",
+    "file_size": 1578496,
+    "file_type": "PE",
+    "md5": "bbbc88f32b8125a513f672bc5f336705",
+    "sha1": "6943f3522e4651977fd59659eabd33d3effebd12",
+    "sha256": "b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682",
+    "zone_identifier": {
+      "file_path": "C:\\Users\\pulak\\Downloads\\b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682",
+      "has_zone_id": true,
+      "zone_id": 3,
+      "zone_name": "Internet",
+      "referrer_url": null,
+      "host_url": "https://web.whatsapp.com/\u0000",
+      "raw_content": "[ZoneTransfer]\nZoneId=3\nHostUrl=https://web.whatsapp.com/\u0000",
+      "timestamp": "2025-11-20T02:34:47.220260Z"
+    },
+    "exif_data": {},
+    "pe_metadata": {},
+    "file_metadata": {
+      "file_path": "C:\\Users\\pulak\\Downloads\\b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682",
+      "file_name": "b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682",
+      "file_size": 1578496,
+      "file_extension": "",
+      "created_time": "2025-11-19T13:08:31.627567Z",
+      "modified_time": "2025-11-19T13:08:31.772204Z",
+      "accessed_time": "2025-11-20T08:04:40.837752Z"
+    }
+  },
+  "hex_dump": {
+    "hex_dump": "00000000  4d 5a 90 00 03 00 00 00 04 00 00 00 ff ff 00 00  |MZ..............|\n00000010  b8 00 00 00 00 00 00 00 40 00 00 00 00 00 00 00  |........@.......|\n00000020  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  |................|\n00000030  00 00 00 00 00 00 00 00 00 00 00 00 80 00 00 00  |................|\n00000040  0e 1f ba 0e 00 b4 09 cd 21 b8 01 4c cd 21 54 68  |........!..L.!Th|\n00000050  69 73 20 70 72 6f 67 72 61 6d 20 63 61 6e 6e 6f  |is program canno|\n00000060  74 20 62 65 20 72 75 6e 20 69 6e 20 44 4f 53 20  |t be run in DOS |\n00000070  6d 6f 64 65 2e 0d 0d 0a 24 00 00 00 00 00 00 00  |mode....$.......|\n00000080  50 45 00 00 4c 01 09 00 a6 64 b6 56 00 00 00 00  |PE..L....d.V....|\n00000090  00 00 00 00 e0 00 0f 03 0b 01 02 17 00 38 01 00  |.............8..|\n000000a0  00 12 18 00 00 4c 00 00 a0 12 00 00 00 10 00 00  |.....L..........|\n000000b0  00 50 01 00 00 00 40 00 00 10 00 00 00 02 00 00  |.P....@.........|\n000000c0  04 00 00 00 01 00 00 00 04 00 00 00 00 00 00 00  |................|\n000000d0  00 c0 18 00 00 04 00 00 5e a6 18 00 02 00 00 00  |........^.......|\n000000e0  00 00 20 00 00 10 00 00 00 00 10 00 00 10 00 00  |.. .............|\n000000f0  00 00 00 00 10 00 00 00 00 00 00 00 00 00 00 00  |................|\n00000100  00 f0 01 00 98 0d 00 00 00 20 02 00 30 92 16 00  |......... ..0...|\n00000110  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  |................|\n00000120  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  |................|\n00000130  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  |................|\n00000140  00 10 02 00 18 00 00 00 00 00 00 00 00 00 00 00  |................|\n00000150  00 00 00 00 00 00 00 00 60 f2 01 00 e8 01 00 00  |........`.......|\n00000160  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  |................|\n00000170  00 00 00 00 00 00 00 00 2e 74 65 78 74 00 00 00  |.........text...|\n00000180  d0 37 01 00 00 10 00 00 00 38 01 00 00 04 00 00  |.7.......8......|\n00000190  00 00 00 00 00 00 00 00 00 00 00 00 60 00 50 60  |............`.P`|\n000001a0  2e 64 61 74 61 00 00 00 64 04 00 00 00 50 01 00  |.data...d....P..|\n000001b0  00 06 00 00 00 3c 01 00 00 00 00 00 00 00 00 00  |.....<..........|\n000001c0  00 00 00 00 40 00 60 c0 2e 72 64 61 74 61 00 00  |....@.`..rdata..|\n000001d0  14 28 00 00 00 60 01 00 00 2a 00 00 00 42 01 00  |.(...`...*...B..|\n000001e0  00 00 00 00 00 00 00 00 00 00 00 00 40 00 60 40  |............@.`@|\n000001f0  2e 65 68 5f 66 72 61 6d f8 03 00 00 00 90 01 00  |.eh_fram........|",
+    "ascii_dump": "MZ......................@...............................................!..L.!This program cannot be run in DOS mode....$.......PE..L....d.V.................8.......L...........P....@.................................^......... ...................................... ..0...........................................................................`................................text....7.......8..................`.P`.data...d....P.......<..............@.`..rdata...(...`...*...B..............@.`@.eh_fram........",
+    "bytes_dumped": 512,
+    "total_file_size": 1578496,
+    "analysis": {
+      "file_signature": "MZ (PE Executable)",
+      "file_type_detected": "Windows Executable (PE/EXE/DLL)",
+      "suspicious_strings": [],
+      "embedded_urls": [],
+      "embedded_ips": [],
+      "printable_strings": [
+        "!This program cannot be run in DOS mode.",
+        ".text",
+        "P`.data",
+        ".rdata",
+        "`@.eh_fram"
+      ],
+      "entropy_analysis": "LOW (3.04/8.0) - Plain text or low complexity",
+      "suspicious_patterns": [
+        "Null byte padding detected",
+        "High null byte density (>30%)"
+      ],
+      "suspicious_commands": [],
+      "decoded_strings": [],
+      "malicious_code_lines": [],
+      "disassembly": {
+        "architecture": "x86",
+        "instructions": [
+          {
+            "offset": "0x00000000",
+            "bytes": "4d",
+            "mnemonic": "dec",
+            "operands": "ebp",
+            "mode": "x86"
+          },
+          {
+            "offset": "0x00000001",
+            "bytes": "5a",
+            "mnemonic": "pop",
+            "operands": "edx",
+            "mode": "x86"
+          },
+          {
+            "offset": "0x00000002",
+            "bytes": "90",
+            "mnemonic": "nop",
+            "operands": "",
+            "mode": "x86"
+          },
+          {
+            "offset": "0x00000003",
+            "bytes": "0003",
+            "mnemonic": "add",
+            "operands": "byte ptr [ebx], al",
+            "mode": "x86"
+          },
+          {
+            "offset": "0x00000005",
+            "bytes": "0000",
+            "mnemonic": "add",
+            "operands": "byte ptr [eax], al",
+            "mode": "x86"
+          },
+          {
+            "offset": "0x00000007",
+            "bytes": "000400",
+            "mnemonic": "add",
+            "operands": "byte ptr [eax + eax], al",
+            "mode": "x86"
+          },
+          {
+            "offset": "0x0000000a",
+            "bytes": "0000",
+            "mnemonic": "add",
+            "operands": "byte ptr [eax], al",
+            "mode": "x86"
+          }
+        ]
+      }
+    }
+  },
+  "case_info": {
+    "case_number": "CASE-20251120-080448",
+    "case_name": "Analysis of b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682",
+    "examiner": "ZIWIZ Analyst",
+    "organization": "ZIWIZ Forensics Lab",
+    "description": "Automated forensic analysis of b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682"
+  },
+  "executive_summary": {
+    "summary": "Real-time forensic analysis detected 4 MITRE ATT&CK techniques. Risk level: HIGH",
+    "key_findings": [
+      "MALWARE DETECTED with 100% confidence",
+      "1 YARA rule matches",
+      "File downloaded from Internet",
+      "ML model flagged file as malicious",
+      "Statistical analysis: 87.9% malicious blocks detected",
+      "Hybrid Analysis: MALICIOUS (threat score: 100/100, 87 AV engines)"
+    ],
+    "threat_level": "HIGH",
+    "incident_type": "Malware"
+  },
+  "technical_findings": [
+    {
+      "category": "Malware Detection",
+      "title": "YARA Rule Match: ThreadControl__Context",
+      "description": "YARA rule ThreadControl__Context matched",
+      "severity": "MEDIUM",
+      "evidence": [],
+      "timestamp": "2025-11-20T08:04:53.006639Z"
+    },
+    {
+      "category": "Detection Scoring",
+      "title": "Confidence Score Breakdown: 100 points (HIGH risk)",
+      "description": "Total confidence score: 100 points. Risk level: HIGH. Malware threshold: 40 points. HIGH risk: \u226570 points, MEDIUM risk: 40-69 points, LOW risk: <40 points. Scoring contributions from 2 scanner(s).",
+      "severity": "HIGH",
+      "evidence": [
+        "Hybrid Analysis (Virtual Sandbox): +100 points - Cloud sandbox analysis: MALICIOUS (threat score: 100/100, 87 AV engines) (can detect alone)",
+        "Statistical Analysis: +88 points - Block-level statistical model flagged malicious patterns (can detect alone)"
+      ],
+      "timestamp": "2025-11-20T08:04:53.006655Z"
+    },
+    {
+      "category": "File Provenance",
+      "title": "File Downloaded from External URL",
+      "description": "Source: Unknown",
+      "severity": "MEDIUM",
+      "evidence": [],
+      "timestamp": "2025-11-20T08:04:53.006658Z"
+    },
+    {
+      "category": "Machine Learning",
+      "title": "ML Verdict: Malicious",
+      "description": "Model: Malware-Detection-ML-Model",
+      "severity": "HIGH",
+      "evidence": [],
+      "timestamp": "2025-11-20T08:04:53.006660Z"
+    },
+    {
+      "category": "Statistical Byte-Level Analysis",
+      "title": "Statistical Analysis: Malicious",
+      "description": "Analyzed 1542 blocks (1KB each). Malicious ratio: 87.9% (1356/1542 blocks). Score: 87/100. Method: Tabish et al. - 13 statistical features (Simpson's Index, Entropy, KL Divergence, etc.) across 1-4 grams.",
+      "severity": "HIGH",
+      "evidence": [
+        "Total blocks analyzed: 1542",
+        "Malicious blocks detected: 1356",
+        "Average block score: 64.11",
+        "Max block score: 70"
+      ],
+      "timestamp": "2025-11-20T08:04:53.006666Z"
+    },
+    {
+      "category": "Cloud Sandbox Analysis (Hybrid Analysis)",
+      "title": "Behavioral Analysis: MALICIOUS",
+      "description": "Cloud-based behavioral analysis completed with verdict: MALICIOUS. The sample was executed in an isolated Windows 10 64-bit sandbox environment. Behavioral monitoring detected threat score of 100/100. 54 MITRE ATT&CK techniques identified. 110 behavioral signatures detected.",
+      "severity": "CRITICAL",
+      "evidence": [
+        "Verdict: MALICIOUS",
+        "Threat Score: 100/100",
+        "AV Detection Rate: 87 engines",
+        "Malware Family: Trojan.DownLoad3",
+        "Full Report: https://hybrid-analysis.com/sample/b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682"
+      ],
+      "timestamp": "2025-11-20T08:04:53.006676Z"
+    }
+  ],
+  "evidence_list": [],
+  "timeline": [
+    {
+      "timestamp": "2025-11-19T13:08:31.627567Z",
+      "event_type": "FILE_CREATED",
+      "description": "File b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682 created on system",
+      "file_path": "C:\\Users\\pulak\\Downloads\\b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682",
+      "file_size": 1578496,
+      "technique_id": "T1105",
+      "technique_name": "Ingress Tool Transfer",
+      "source": "File System (st_ctime)",
+      "severity": "HIGH"
+    },
+    {
+      "timestamp": "2025-11-19T13:08:31.627567Z",
+      "event_type": "FILE_CREATED_METADATA",
+      "description": "b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682 created time per captured metadata",
+      "file_path": "C:\\Users\\pulak\\Downloads\\b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682",
+      "source": "Phase2 File Metadata",
+      "severity": "HIGH"
+    },
+    {
+      "timestamp": "2025-11-19T13:08:31.772204Z",
+      "event_type": "FILE_MODIFIED",
+      "description": "File b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682 last modified",
+      "file_path": "C:\\Users\\pulak\\Downloads\\b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682",
+      "technique_id": "T1070.004",
+      "technique_name": "Indicator Removal: File Deletion",
+      "source": "File System (st_mtime)",
+      "severity": "MEDIUM"
+    },
+    {
+      "timestamp": "2025-11-19T13:08:31.772204Z",
+      "event_type": "FILE_MODIFIED_METADATA",
+      "description": "b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682 modified time per captured metadata",
+      "file_path": "C:\\Users\\pulak\\Downloads\\b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682",
+      "source": "Phase2 File Metadata",
+      "severity": "MEDIUM"
+    },
+    {
+      "timestamp": "2025-11-20T08:04:40.837752Z",
+      "event_type": "FILE_ACCESSED_METADATA",
+      "description": "b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682 accessed time per captured metadata",
+      "file_path": "C:\\Users\\pulak\\Downloads\\b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682",
+      "source": "Phase2 File Metadata",
+      "severity": "LOW"
+    },
+    {
+      "timestamp": "2025-11-20T08:04:47.377825Z",
+      "event_type": "FILE_ACCESSED",
+      "description": "File b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682 last accessed",
+      "file_path": "C:\\Users\\pulak\\Downloads\\b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682",
+      "source": "File System (st_atime)",
+      "severity": "LOW"
+    },
+    {
+      "event_type": "FILE_DOWNLOADED",
+      "description": "File downloaded from Internet (Zone ID: Unknown)",
+      "source_url": "Unknown",
+      "referrer_url": "Unknown",
+      "technique_id": "T1566.001",
+      "technique_name": "Phishing: Spearphishing Attachment",
+      "source": "Zone.Identifier (ADS)",
+      "severity": "HIGH",
+      "timestamp": "2025-11-20T08:04:47.393848Z"
+    },
+    {
+      "event_type": "MALWARE_SIGNATURE_MATCH",
+      "description": "YARA rule matched: ThreadControl__Context",
+      "rule_name": "ThreadControl__Context",
+      "category": "antidebug_antivm",
+      "technique_id": "T1204.002",
+      "technique_name": "User Execution: Malicious File",
+      "source": "YARA Scanner",
+      "severity": "MEDIUM",
+      "timestamp": "2025-11-20T08:04:47.393852Z"
+    },
+    {
+      "event_type": "THREAT_INDICATOR",
+      "description": "Hybrid Analysis: MALICIOUS",
+      "source": "Phase 1 Detector",
+      "severity": "HIGH",
+      "timestamp": "2025-11-20T08:04:47.393855Z"
+    },
+    {
+      "event_type": "THREAT_INDICATOR",
+      "description": "Threat Score: 100/100",
+      "source": "Phase 1 Detector",
+      "severity": "HIGH",
+      "timestamp": "2025-11-20T08:04:47.393857Z"
+    },
+    {
+      "event_type": "THREAT_INDICATOR",
+      "description": "AV Detection: 87 engines",
+      "source": "Phase 1 Detector",
+      "severity": "HIGH",
+      "timestamp": "2025-11-20T08:04:47.393859Z"
+    },
+    {
+      "event_type": "THREAT_INDICATOR",
+      "description": "Family: Trojan.DownLoad3",
+      "source": "Phase 1 Detector",
+      "severity": "HIGH",
+      "timestamp": "2025-11-20T08:04:47.393860Z"
+    },
+    {
+      "event_type": "ML_CLASSIFICATION",
+      "description": "ML verdict: Malicious (85% confidence)",
+      "source": "Malware-Detection-ML-Model",
+      "severity": "HIGH",
+      "timestamp": "2025-11-20T08:04:47.393867Z"
+    }
+  ],
+  "iocs": [
+    {
+      "type": "YARA Rule",
+      "value": "ThreadControl__Context",
+      "confidence": "HIGH"
+    },
+    {
+      "type": "MD5 Hash",
+      "value": "bbbc88f32b8125a513f672bc5f336705",
+      "confidence": "HIGH"
+    },
+    {
+      "type": "SHA1 Hash",
+      "value": "6943f3522e4651977fd59659eabd33d3effebd12",
+      "confidence": "HIGH"
+    },
+    {
+      "type": "SHA256 Hash",
+      "value": "b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682",
+      "confidence": "HIGH"
+    },
+    {
+      "type": "ML Verdict",
+      "value": "Malware-Detection-ML-Model",
+      "confidence": "MEDIUM"
+    }
+  ],
+  "mitre_techniques": [
+    {
+      "id": "T1204.002",
+      "name": "User Execution: Malicious File",
+      "tactic": "Execution"
+    },
+    {
+      "id": "T1105",
+      "name": "Ingress Tool Transfer",
+      "tactic": "Command and Control"
+    },
+    {
+      "id": "T1070.004",
+      "name": "Indicator Removal: File Deletion",
+      "tactic": "Unknown"
+    },
+    {
+      "id": "T1566.001",
+      "name": "Phishing: Spearphishing Attachment",
+      "tactic": "Unknown"
+    },
+    {
+      "id": "T1106",
+      "name": "Native API",
+      "tactic": "Execution"
+    },
+    {
+      "id": "T1059.003",
+      "name": "Windows Command Shell",
+      "tactic": "Execution"
+    },
+    {
+      "id": "T1129",
+      "name": "Shared Modules",
+      "tactic": "Execution"
+    },
+    {
+      "id": "T1543.003",
+      "name": "Windows Service",
+      "tactic": "Persistence"
+    },
+    {
+      "id": "T1543",
+      "name": "Create or Modify System Process",
+      "tactic": "Persistence"
+    },
+    {
+      "id": "T1055.003",
+      "name": "Thread Execution Hijacking",
+      "tactic": "Privilege Escalation"
+    },
+    {
+      "id": "T1055.001",
+      "name": "Dynamic-link Library Injection",
+      "tactic": "Privilege Escalation"
+    },
+    {
+      "id": "T1055.015",
+      "name": "ListPlanting",
+      "tactic": "Privilege Escalation"
+    },
+    {
+      "id": "T1055.011",
+      "name": "Extra Window Memory Injection",
+      "tactic": "Privilege Escalation"
+    }
+  ],
+  "memory_analysis": {
+    "status": "skipped",
+    "processes": [],
+    "suspicious": []
+  },
+  "live_task_scan": {
+    "status": "skipped",
+    "processes": [],
+    "suspicious": []
+  },
+  "forensic_image_analysis": {
+    "status": "skipped"
+  },
+  "detection_scoring": {
+    "total_score": 100,
+    "risk_level": "high",
+    "malware_threshold": 40,
+    "medium_threshold": 40,
+    "high_threshold": 70,
+    "breakdown": [
+      {
+        "scanner": "Hybrid Analysis (Virtual Sandbox)",
+        "points": 100,
+        "reason": "Cloud sandbox analysis: MALICIOUS (threat score: 100/100, 87 AV engines)",
+        "can_detect_alone": true,
+        "authoritative": true
+      },
+      {
+        "scanner": "Statistical Analysis",
+        "points": 88,
+        "reason": "Block-level statistical model flagged malicious patterns",
+        "can_detect_alone": true
+      }
+    ]
+  },
+  "statistical_analysis": {
+    "status": "completed",
+    "malware_detected": true,
+    "suspicious_score": 87,
+    "total_blocks": 1542,
+    "malicious_blocks": 1356,
+    "malicious_ratio": 0.879,
+    "average_block_score": 64.11,
+    "max_block_score": 70
+  },
+  "hybrid_attack_path": {
+    "status": "skipped",
+    "reason": "insufficient_logs"
+  },
+  "zora_context": {
+    "detected_tools": [
+      "Malware Detection Ml Model",
+      "ThreadControl RAT"
+    ],
+    "detected_campaign": "web.whatsapp.com",
+    "min_probability": 0.25,
+    "min_supporting": 2,
+    "prediction_count": 20
+  },
+  "zora_predictions": [
+    {
+      "technique_id": "T1082",
+      "technique_name": "System Information Discovery",
+      "probability": 0.95,
+      "reasoning": "Frequently follows 4 observed techniques; Next kill chain phase: discovery; Observed in 2401.4000000000015 real-world attacks",
+      "support_count": 4,
+      "supporting_techniques": [
+        "T1070.004",
+        "T1105",
+        "T1204.002",
+        "T1566.001"
+      ],
+      "tool_context": [],
+      "campaign_context": null,
+      "ensemble_breakdown": {
+        "cooccurrence": 4.855185788924324,
+        "tool": 0,
+        "campaign": 0,
+        "support": 1.0,
+        "phase_penalty": 1.1,
+        "final_score": 2.2462817471267025
+      }
+    },
+    {
+      "technique_id": "T1027",
+      "technique_name": "Obfuscated Files or Information",
+      "probability": 0.95,
+      "reasoning": "Frequently follows 4 observed techniques; Observed in 3539.0000000000027 real-world attacks",
+      "support_count": 4,
+      "supporting_techniques": [
+        "T1070.004",
+        "T1105",
+        "T1204.002",
+        "T1566.001"
+      ],
+      "tool_context": [],
+      "campaign_context": null,
+      "ensemble_breakdown": {
+        "cooccurrence": 5.1404525887836465,
+        "tool": 0,
+        "campaign": 0,
+        "support": 1.0,
+        "phase_penalty": 1.0,
+        "final_score": 2.1561810355134585
+      }
+    },
+    {
+      "technique_id": "T1071.001",
+      "technique_name": "Web Protocols",
+      "probability": 0.9022094536480411,
+      "reasoning": "Frequently follows 4 observed techniques; Next kill chain phase: command-and-control; Observed in 1469.0000000000007 real-world attacks",
+      "support_count": 4,
+      "supporting_techniques": [
+        "T1070.004",
+        "T1105",
+        "T1204.002",
+        "T1566.001"
+      ],
+      "tool_context": [],
+      "campaign_context": null,
+      "ensemble_breakdown": {
+        "cooccurrence": 4.3559468813971565,
+        "tool": 0,
+        "campaign": 0,
+        "support": 1.0,
+        "phase_penalty": 1.1,
+        "final_score": 2.0266166278147493
+      }
+    },
+    {
+      "technique_id": "T1083",
+      "technique_name": "File and Directory Discovery",
+      "probability": 0.8982480701545974,
+      "reasoning": "Frequently follows 4 observed techniques; Next kill chain phase: discovery; Observed in 1803.0000000000005 real-world attacks",
+      "support_count": 4,
+      "supporting_techniques": [
+        "T1070.004",
+        "T1105",
+        "T1204.002",
+        "T1566.001"
+      ],
+      "tool_context": [],
+      "campaign_context": null,
+      "ensemble_breakdown": {
+        "cooccurrence": 4.335723282681949,
+        "tool": 0,
+        "campaign": 0,
+        "support": 1.0,
+        "phase_penalty": 1.1,
+        "final_score": 2.017718244380058
+      }
+    },
+    {
+      "technique_id": "T1041",
+      "technique_name": "Exfiltration Over C2 Channel",
+      "probability": 0.7902894750293253,
+      "reasoning": "Frequently follows 4 observed techniques; Next kill chain phase: exfiltration; Observed in 1330.2000000000007 real-world attacks",
+      "support_count": 4,
+      "supporting_techniques": [
+        "T1070.004",
+        "T1105",
+        "T1204.002",
+        "T1566.001"
+      ],
+      "tool_context": [],
+      "campaign_context": null,
+      "ensemble_breakdown": {
+        "cooccurrence": 3.7845745970561753,
+        "tool": 0,
+        "campaign": 0,
+        "support": 1.0,
+        "phase_penalty": 1.1,
+        "final_score": 1.7752128227047175
+      }
+    },
+    {
+      "technique_id": "T1005",
+      "technique_name": "T1005",
+      "probability": 0.7493978697409547,
+      "reasoning": "Frequently follows 4 observed techniques; Next kill chain phase: collection; Observed in 936.5999999999997 real-world attacks",
+      "support_count": 4,
+      "supporting_techniques": [
+        "T1070.004",
+        "T1105",
+        "T1204.002",
+        "T1566.001"
+      ],
+      "tool_context": [],
+      "campaign_context": null,
+      "ensemble_breakdown": {
+        "cooccurrence": 3.5758153548516827,
+        "tool": 0,
+        "campaign": 0,
+        "support": 1.0,
+        "phase_penalty": 1.1,
+        "final_score": 1.6833587561347407
+      }
+    },
+    {
+      "technique_id": "T1056.001",
+      "technique_name": "Keylogging",
+      "probability": 0.7020037697582943,
+      "reasoning": "Frequently follows 4 observed techniques; Next kill chain phase: credential-access; Observed in 751.1999999999998 real-world attacks",
+      "support_count": 4,
+      "supporting_techniques": [
+        "T1070.004",
+        "T1105",
+        "T1204.002",
+        "T1566.001"
+      ],
+      "tool_context": [],
+      "campaign_context": null,
+      "ensemble_breakdown": {
+        "cooccurrence": 3.3338596691413462,
+        "tool": 0,
+        "campaign": 0,
+        "support": 1.0,
+        "phase_penalty": 1.1,
+        "final_score": 1.5768982544221926
+      }
+    },
+    {
+      "technique_id": "T1095",
+      "technique_name": "T1095",
+      "probability": 0.6544828386923508,
+      "reasoning": "Frequently follows 4 observed techniques; Next kill chain phase: command-and-control; Observed in 707.5999999999999 real-world attacks",
+      "support_count": 4,
+      "supporting_techniques": [
+        "T1070.004",
+        "T1105",
+        "T1204.002",
+        "T1566.001"
+      ],
+      "tool_context": [],
+      "campaign_context": null,
+      "ensemble_breakdown": {
+        "cooccurrence": 3.0912564871870387,
+        "tool": 0,
+        "campaign": 0,
+        "support": 1.0,
+        "phase_penalty": 1.1,
+        "final_score": 1.4701528543622975
+      }
+    },
+    {
+      "technique_id": "T1071",
+      "technique_name": "Application Layer Protocol",
+      "probability": 0.6460447620825256,
+      "reasoning": "Frequently follows 4 observed techniques; Next kill chain phase: command-and-control; Observed in 1063.1 real-world attacks",
+      "support_count": 4,
+      "supporting_techniques": [
+        "T1070.004",
+        "T1105",
+        "T1204.002",
+        "T1566.001"
+      ],
+      "tool_context": [],
+      "campaign_context": null,
+      "ensemble_breakdown": {
+        "cooccurrence": 3.0481785383927047,
+        "tool": 0,
+        "campaign": 0,
+        "support": 1.0,
+        "phase_penalty": 1.1,
+        "final_score": 1.4511985568927905
+      }
+    },
+    {
+      "technique_id": "T1090",
+      "technique_name": "Proxy",
+      "probability": 0.6311237390221656,
+      "reasoning": "Frequently follows 4 observed techniques; Next kill chain phase: command-and-control; Observed in 822.2999999999997 real-world attacks",
+      "support_count": 4,
+      "supporting_techniques": [
+        "T1070.004",
+        "T1105",
+        "T1204.002",
+        "T1566.001"
+      ],
+      "tool_context": [],
+      "campaign_context": null,
+      "ensemble_breakdown": {
+        "cooccurrence": 2.972003943508743,
+        "tool": 0,
+        "campaign": 0,
+        "support": 1.0,
+        "phase_penalty": 1.1,
+        "final_score": 1.417681735143847
+      }
+    },
+    {
+      "technique_id": "T1486",
+      "technique_name": "Data Encrypted for Impact",
+      "probability": 0.6286812688787449,
+      "reasoning": "Frequently follows 4 observed techniques; Next kill chain phase: impact; Observed in 852.6000000000001 real-world attacks",
+      "support_count": 4,
+      "supporting_techniques": [
+        "T1070.004",
+        "T1105",
+        "T1204.002",
+        "T1566.001"
+      ],
+      "tool_context": [],
+      "campaign_context": null,
+      "ensemble_breakdown": {
+        "cooccurrence": 2.9595346796426796,
+        "tool": 0,
+        "campaign": 0,
+        "support": 1.0,
+        "phase_penalty": 1.1,
+        "final_score": 1.4121952590427793
+      }
+    },
+    {
+      "technique_id": "T1003",
+      "technique_name": "OS Credential Dumping",
+      "probability": 0.621771492131929,
+      "reasoning": "Frequently follows 4 observed techniques; Next kill chain phase: credential-access; Observed in 834.0 real-world attacks",
+      "support_count": 4,
+      "supporting_techniques": [
+        "T1070.004",
+        "T1105",
+        "T1204.002",
+        "T1566.001"
+      ],
+      "tool_context": [],
+      "campaign_context": null,
+      "ensemble_breakdown": {
+        "cooccurrence": 2.924258985590195,
+        "tool": 0,
+        "campaign": 0,
+        "support": 1.0,
+        "phase_penalty": 1.1,
+        "final_score": 1.3966739536596862
+      }
+    },
+    {
+      "technique_id": "T1555.003",
+      "technique_name": "T1555.003",
+      "probability": 0.6190823489109964,
+      "reasoning": "Frequently follows 4 observed techniques; Next kill chain phase: credential-access; Observed in 507.0 real-world attacks",
+      "support_count": 4,
+      "supporting_techniques": [
+        "T1070.004",
+        "T1105",
+        "T1204.002",
+        "T1566.001"
+      ],
+      "tool_context": [],
+      "campaign_context": null,
+      "ensemble_breakdown": {
+        "cooccurrence": 2.9105304098343083,
+        "tool": 0,
+        "campaign": 0,
+        "support": 1.0,
+        "phase_penalty": 1.1,
+        "final_score": 1.3906333803270958
+      }
+    },
+    {
+      "technique_id": "T1056",
+      "technique_name": "T1056",
+      "probability": 0.6041661185611883,
+      "reasoning": "Frequently follows 4 observed techniques; Next kill chain phase: credential-access; Observed in 817.2 real-world attacks",
+      "support_count": 4,
+      "supporting_techniques": [
+        "T1070.004",
+        "T1105",
+        "T1204.002",
+        "T1566.001"
+      ],
+      "tool_context": [],
+      "campaign_context": null,
+      "ensemble_breakdown": {
+        "cooccurrence": 2.834380282628146,
+        "tool": 0,
+        "campaign": 0,
+        "support": 1.0,
+        "phase_penalty": 1.1,
+        "final_score": 1.3571273243563844
+      }
+    },
+    {
+      "technique_id": "T1003.001",
+      "technique_name": "LSASS Memory",
+      "probability": 0.5969262391285467,
+      "reasoning": "Frequently follows 4 observed techniques; Next kill chain phase: credential-access; Observed in 460.19999999999993 real-world attacks",
+      "support_count": 4,
+      "supporting_techniques": [
+        "T1070.004",
+        "T1105",
+        "T1204.002",
+        "T1566.001"
+      ],
+      "tool_context": [],
+      "campaign_context": null,
+      "ensemble_breakdown": {
+        "cooccurrence": 2.7974193530350986,
+        "tool": 0,
+        "campaign": 0,
+        "support": 1.0,
+        "phase_penalty": 1.1,
+        "final_score": 1.3408645153354437
+      }
+    },
+    {
+      "technique_id": "T1021.001",
+      "technique_name": "Remote Desktop Protocol",
+      "probability": 0.5860111654117965,
+      "reasoning": "Frequently follows 4 observed techniques; Next kill chain phase: lateral-movement; Observed in 418.0999999999998 real-world attacks",
+      "support_count": 4,
+      "supporting_techniques": [
+        "T1070.004",
+        "T1105",
+        "T1204.002",
+        "T1566.001"
+      ],
+      "tool_context": [],
+      "campaign_context": null,
+      "ensemble_breakdown": {
+        "cooccurrence": 2.741695873811284,
+        "tool": 0,
+        "campaign": 0,
+        "support": 1.0,
+        "phase_penalty": 1.1,
+        "final_score": 1.3163461844769655
+      }
+    },
+    {
+      "technique_id": "T1027.002",
+      "technique_name": "T1027.002",
+      "probability": 0.5824112443812356,
+      "reasoning": "Frequently follows 4 observed techniques; Observed in 567.8999999999996 real-world attacks",
+      "support_count": 4,
+      "supporting_techniques": [
+        "T1070.004",
+        "T1105",
+        "T1204.002",
+        "T1566.001"
+      ],
+      "tool_context": [],
+      "campaign_context": null,
+      "ensemble_breakdown": {
+        "cooccurrence": 3.0206493689372964,
+        "tool": 0,
+        "campaign": 0,
+        "support": 1.0,
+        "phase_penalty": 1.0,
+        "final_score": 1.3082597475749187
+      }
+    },
+    {
+      "technique_id": "T1021",
+      "technique_name": "Remote Services",
+      "probability": 0.5738020024912625,
+      "reasoning": "Frequently follows 4 observed techniques; Next kill chain phase: lateral-movement; Observed in 602.7 real-world attacks",
+      "support_count": 4,
+      "supporting_techniques": [
+        "T1070.004",
+        "T1105",
+        "T1204.002",
+        "T1566.001"
+      ],
+      "tool_context": [],
+      "campaign_context": null,
+      "ensemble_breakdown": {
+        "cooccurrence": 2.6793658287747117,
+        "tool": 0,
+        "campaign": 0,
+        "support": 1.0,
+        "phase_penalty": 1.1,
+        "final_score": 1.2889209646608735
+      }
+    },
+    {
+      "technique_id": "T1562.001",
+      "technique_name": "Disable or Modify Tools",
+      "probability": 0.5569564709172202,
+      "reasoning": "Frequently follows 4 observed techniques; Observed in 513.6999999999998 real-world attacks",
+      "support_count": 4,
+      "supporting_techniques": [
+        "T1070.004",
+        "T1105",
+        "T1204.002",
+        "T1566.001"
+      ],
+      "tool_context": [],
+      "campaign_context": null,
+      "ensemble_breakdown": {
+        "cooccurrence": 2.8777028864136396,
+        "tool": 0,
+        "campaign": 0,
+        "support": 1.0,
+        "phase_penalty": 1.0,
+        "final_score": 1.2510811545654559
+      }
+    },
+    {
+      "technique_id": "T1070",
+      "technique_name": "Indicator Removal",
+      "probability": 0.5560661030688672,
+      "reasoning": "Frequently follows 4 observed techniques; Observed in 713.4000000000001 real-world attacks",
+      "support_count": 4,
+      "supporting_techniques": [
+        "T1070.004",
+        "T1105",
+        "T1204.002",
+        "T1566.001"
+      ],
+      "tool_context": [],
+      "campaign_context": null,
+      "ensemble_breakdown": {
+        "cooccurrence": 2.8727028437986792,
+        "tool": 0,
+        "campaign": 0,
+        "support": 1.0,
+        "phase_penalty": 1.0,
+        "final_score": 1.249081137519472
+      }
+    }
+  ],
+  "threat_actors": [
+    {
+      "actor_name": "Cobalt Group",
+      "confidence": 0.3497326203208556,
+      "match_percentage": 75.0,
+      "technique_count": 0
+    },
+    {
+      "actor_name": "Cobalt Gang",
+      "confidence": 0.3497326203208556,
+      "match_percentage": 75.0,
+      "technique_count": 0
+    },
+    {
+      "actor_name": "Windshift",
+      "confidence": 0.3497326203208556,
+      "match_percentage": 75.0,
+      "technique_count": 0
+    },
+    {
+      "actor_name": "Muddy Water",
+      "confidence": 0.29772727272727273,
+      "match_percentage": 75.0,
+      "technique_count": 0
+    },
+    {
+      "actor_name": "TA505",
+      "confidence": 0.29,
+      "match_percentage": 25.0,
+      "technique_count": 0
+    },
+    {
+      "actor_name": "TA551",
+      "confidence": 0.27914438502673794,
+      "match_percentage": 75.0,
+      "technique_count": 0
+    },
+    {
+      "actor_name": "MUDCARP",
+      "confidence": 0.2552884615384615,
+      "match_percentage": 75.0,
+      "technique_count": 0
+    },
+    {
+      "actor_name": "TEMP.Jumper",
+      "confidence": 0.2552884615384615,
+      "match_percentage": 75.0,
+      "technique_count": 0
+    },
+    {
+      "actor_name": "TEMP.Periscope",
+      "confidence": 0.2552884615384615,
+      "match_percentage": 75.0,
+      "technique_count": 0
+    },
+    {
+      "actor_name": "Leviathan",
+      "confidence": 0.2552884615384615,
+      "match_percentage": 75.0,
+      "technique_count": 0
+    }
+  ],
+  "attack_timeline": [
+    {
+      "time_from_start_minutes": 22.4,
+      "time_from_start_hours": 0.37,
+      "technique_id": "T1056.001",
+      "name": "Keylogging",
+      "probability": 0.9176470588235295,
+      "phase": "credential-access",
+      "reasoning": "Commonly used by Cobalt Group (1.8 observations)",
+      "is_actor_specific": true
+    },
+    {
+      "time_from_start_minutes": 38.4,
+      "time_from_start_hours": 0.64,
+      "technique_id": "T1027.003",
+      "name": "T1027.003",
+      "probability": 0.8588235294117648,
+      "phase": "defense-evasion",
+      "reasoning": "Commonly used by Cobalt Group (0.9 observations)",
+      "is_actor_specific": true
+    },
+    {
+      "time_from_start_minutes": 129.2,
+      "time_from_start_hours": 2.15,
+      "technique_id": "T1041",
+      "name": "Exfiltration Over C2 Channel",
+      "probability": 0.8588235294117648,
+      "phase": "exfiltration",
+      "reasoning": "Commonly used by Cobalt Group (0.9 observations)",
+      "is_actor_specific": true
+    },
+    {
+      "time_from_start_minutes": 161.9,
+      "time_from_start_hours": 2.7,
+      "technique_id": "T1005",
+      "name": "T1005",
+      "probability": 0.95,
+      "phase": "collection",
+      "reasoning": "Commonly used by Cobalt Group (0.9 observations)",
+      "is_actor_specific": true
+    },
+    {
+      "time_from_start_minutes": 183.1,
+      "time_from_start_hours": 3.05,
+      "technique_id": "T1068",
+      "name": "Exploitation for Privilege Escalation",
+      "probability": 0.95,
+      "phase": "privilege-escalation",
+      "reasoning": "Commonly used by Cobalt Group (0.9 observations)",
+      "is_actor_specific": true
+    },
+    {
+      "time_from_start_minutes": 217.0,
+      "time_from_start_hours": 3.62,
+      "technique_id": "T1113",
+      "name": "T1113",
+      "probability": 0.95,
+      "phase": "unknown",
+      "reasoning": "Commonly used by Cobalt Group (0.9 observations)",
+      "is_actor_specific": true
+    },
+    {
+      "time_from_start_minutes": 233.5,
+      "time_from_start_hours": 3.89,
+      "technique_id": "T1027.002",
+      "name": "T1027.002",
+      "probability": 0.95,
+      "phase": "defense-evasion",
+      "reasoning": "Commonly used by Cobalt Group (0.9 observations)",
+      "is_actor_specific": true
+    }
+  ],
+  "recommendations": [
+    {
+      "priority": "CRITICAL",
+      "title": "Prepare for System Information Discovery",
+      "description": "AI predicts System Information Discovery with 95% probability. Frequently follows 4 observed techniques; Next kill chain phase: discovery; Observed in 2401.4000000000015 real-world attacks",
+      "technique_prevented": "T1082"
+    },
+    {
+      "priority": "CRITICAL",
+      "title": "Prepare for Obfuscated Files or Information",
+      "description": "AI predicts Obfuscated Files or Information with 95% probability. Frequently follows 4 observed techniques; Observed in 3539.0000000000027 real-world attacks",
+      "technique_prevented": "T1027"
+    },
+    {
+      "priority": "CRITICAL",
+      "title": "Prepare for Web Protocols",
+      "description": "AI predicts Web Protocols with 90% probability. Frequently follows 4 observed techniques; Next kill chain phase: command-and-control; Observed in 1469.0000000000007 real-world attacks",
+      "technique_prevented": "T1071.001"
+    },
+    {
+      "priority": "CRITICAL",
+      "title": "Prepare for File and Directory Discovery",
+      "description": "AI predicts File and Directory Discovery with 89% probability. Frequently follows 4 observed techniques; Next kill chain phase: discovery; Observed in 1803.0000000000005 real-world attacks",
+      "technique_prevented": "T1083"
+    },
+    {
+      "priority": "HIGH",
+      "title": "Prepare for Exfiltration Over C2 Channel",
+      "description": "AI predicts Exfiltration Over C2 Channel with 79% probability. Frequently follows 4 observed techniques; Next kill chain phase: exfiltration; Observed in 1330.2000000000007 real-world attacks",
+      "technique_prevented": "T1041"
+    },
+    {
+      "priority": "HIGH",
+      "title": "Prepare for T1005",
+      "description": "AI predicts T1005 with 74% probability. Frequently follows 4 observed techniques; Next kill chain phase: collection; Observed in 936.5999999999997 real-world attacks",
+      "technique_prevented": "T1005"
+    },
+    {
+      "priority": "HIGH",
+      "title": "Prepare for Keylogging",
+      "description": "AI predicts Keylogging with 70% probability. Frequently follows 4 observed techniques; Next kill chain phase: credential-access; Observed in 751.1999999999998 real-world attacks",
+      "technique_prevented": "T1056.001"
+    },
+    {
+      "priority": "HIGH",
+      "title": "Prepare for T1095",
+      "description": "AI predicts T1095 with 65% probability. Frequently follows 4 observed techniques; Next kill chain phase: command-and-control; Observed in 707.5999999999999 real-world attacks",
+      "technique_prevented": "T1095"
+    },
+    {
+      "priority": "HIGH",
+      "title": "Prepare for Application Layer Protocol",
+      "description": "AI predicts Application Layer Protocol with 64% probability. Frequently follows 4 observed techniques; Next kill chain phase: command-and-control; Observed in 1063.1 real-world attacks",
+      "technique_prevented": "T1071"
+    },
+    {
+      "priority": "HIGH",
+      "title": "Prepare for Proxy",
+      "description": "AI predicts Proxy with 63% probability. Frequently follows 4 observed techniques; Next kill chain phase: command-and-control; Observed in 822.2999999999997 real-world attacks",
+      "technique_prevented": "T1090"
+    }
+  ],
+  "hybrid_analysis": {
+    "verdict": "malicious",
+    "threat_score": 100,
+    "threat_level": 2,
+    "av_detect": 87,
+    "vx_family": "Trojan.DownLoad3",
+    "classification_tags": [],
+    "mitre_techniques": [
+      {
+        "id": "T1106",
+        "technique": "Native API",
+        "tactic": "Execution",
+        "malicious_count": 0,
+        "suspicious_count": 3
+      },
+      {
+        "id": "T1059.003",
+        "technique": "Windows Command Shell",
+        "tactic": "Execution",
+        "malicious_count": 0,
+        "suspicious_count": 0
+      },
+      {
+        "id": "T1129",
+        "technique": "Shared Modules",
+        "tactic": "Execution",
+        "malicious_count": 0,
+        "suspicious_count": 0
+      },
+      {
+        "id": "T1543.003",
+        "technique": "Windows Service",
+        "tactic": "Persistence",
+        "malicious_count": 0,
+        "suspicious_count": 0
+      },
+      {
+        "id": "T1543",
+        "technique": "Create or Modify System Process",
+        "tactic": "Persistence",
+        "malicious_count": 0,
+        "suspicious_count": 0
+      },
+      {
+        "id": "T1055.003",
+        "technique": "Thread Execution Hijacking",
+        "tactic": "Privilege Escalation",
+        "malicious_count": 0,
+        "suspicious_count": 1
+      },
+      {
+        "id": "T1055.001",
+        "technique": "Dynamic-link Library Injection",
+        "tactic": "Privilege Escalation",
+        "malicious_count": 0,
+        "suspicious_count": 0
+      },
+      {
+        "id": "T1543.003",
+        "technique": "Windows Service",
+        "tactic": "Privilege Escalation",
+        "malicious_count": 0,
+        "suspicious_count": 0
+      },
+      {
+        "id": "T1055.015",
+        "technique": "ListPlanting",
+        "tactic": "Privilege Escalation",
+        "malicious_count": 0,
+        "suspicious_count": 0
+      },
+      {
+        "id": "T1055.011",
+        "technique": "Extra Window Memory Injection",
+        "tactic": "Privilege Escalation",
+        "malicious_count": 0,
+        "suspicious_count": 1
+      },
+      {
+        "id": "T1543",
+        "technique": "Create or Modify System Process",
+        "tactic": "Privilege Escalation",
+        "malicious_count": 0,
+        "suspicious_count": 0
+      },
+      {
+        "id": "T1134",
+        "technique": "Access Token Manipulation",
+        "tactic": "Privilege Escalation",
+        "malicious_count": 0,
+        "suspicious_count": 0
+      },
+      {
+        "id": "T1055.005",
+        "technique": "Thread Local Storage",
+        "tactic": "Privilege Escalation",
+        "malicious_count": 0,
+        "suspicious_count": 1
+      },
+      {
+        "id": "T1622",
+        "technique": "Debugger Evasion",
+        "tactic": "Defense Evasion",
+        "malicious_count": 0,
+        "suspicious_count": 1
+      },
+      {
+        "id": "T1055.003",
+        "technique": "Thread Execution Hijacking",
+        "tactic": "Defense Evasion",
+        "malicious_count": 0,
+        "suspicious_count": 1
+      }
+    ],
+    "signatures": [
+      {
+        "name": "Contains ability to create/open files (API string)",
+        "threat_level": 0,
+        "category": "General",
+        "description": "Found reference to API \"CreateFileA\" (Indicator: \"CreateFile\"; File: \"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682\")\n Found reference to API \"CreateFileA\" (Indicator: \"CreateFile\"; Source: \"00000000-00008160.00000001.176957.0041E000.00000004.mdmp\")"
+      },
+      {
+        "name": "Contains ability to execute an application (API string)",
+        "threat_level": 0,
+        "category": "General",
+        "description": "Found reference to API \"ShellExecuteA\" (Indicator: \"ShellExecute\"; File: \"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682\")\n Found reference to API \"ShellExecuteA\" (Indicator: \"ShellExecute\"; Source: \"00000000-00008160.00000001.176957.0041E000.00000004.mdmp\")"
+      },
+      {
+        "name": "Contains registry location strings",
+        "threat_level": 0,
+        "category": "General",
+        "description": "\"/c reg add$\"HKCU\\SOFTWARE\" in Source: b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682, \"/c reg add$\"HKCU\\SOFTWARE\" in Source: 00000000-00008160.00000000.176817.00416000.00000002.mdmp"
+      },
+      {
+        "name": "Able to retrieve command line parameters of the running process",
+        "threat_level": 0,
+        "category": "General",
+        "description": "Found string \"GetCommandLineA\" (Source: \"00000000-00008160.00000001.176957.0041E000.00000004.mdmp\")"
+      },
+      {
+        "name": "Loads the Bcrypt module DLL",
+        "threat_level": 0,
+        "category": "General",
+        "description": "\"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682.exe\" loaded module \"%WINDIR%\\SysWOW64\\bcryptprimitives.dll\" at 76EE0000"
+      },
+      {
+        "name": "Uses 32 bit executable PE",
+        "threat_level": 0,
+        "category": "General",
+        "description": "\"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682\" has flags like  IMAGE_FILE_32BIT_MACHINE\n IMAGE_FILE_EXECUTABLE"
+      },
+      {
+        "name": "PE file entrypoint instructions",
+        "threat_level": 0,
+        "category": "General",
+        "description": "\"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682\" file has an entrypoint instructions - \"sub\tesp, 0x1c,mov\tdword ptr [esp], 2,call\tdword ptr [0x41f398],call\t0x401000,lea\tesi, [esi],lea\tedi, [edi],mov\teax, dword ptr [0x41f3c8],jmp\teax,mov\tesi, esi,lea\tedi, [edi],mov\teax, dword ptr [0x41f3b8],jmp\teax,nop\t,nop\t,nop\t,nop\t,nop\t,nop\t,nop\t,nop\t,nop\t,mov\teax, dword ptr [0x415460],test\teax, eax,je\t0x40132a,push\tebp,mov\tebp, esp,sub\tesp, 0x18,mov\tdword ptr [esp], 0x416000,call\t0x402660,mov\tedx, 0,sub\tesp, 4,\""
+      },
+      {
+        "name": "Contains ability to set/get the last-error code for a calling thread (API string)",
+        "threat_level": 0,
+        "category": "General",
+        "description": "Found reference to API \"GetLastError\" (Indicator: \"GetLastError\"; File: \"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682\")\n Found reference to API \"SetLastError\" (Indicator: \"SetLastError\"; File: \"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682\")\n Found reference to API \"GetLastError\" (Indicator: \"GetLastError\"; Source: \"00000000-00008160.00000001.176957.0041E000.00000004.mdmp\")\n Found reference to API \"SetLastError\" (Indicator: \"SetLastError\"; Source: \"00000000-00008160.00000001.176957.0041E000.00000004.mdmp\")"
+      },
+      {
+        "name": "Contains ability to find and load resources of specific modules (API string)",
+        "threat_level": 0,
+        "category": "General",
+        "description": "Found reference to API \"LoadResource\" (Indicator: \"LoadResource\"; File: \"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682\")\n Found reference to API \"SizeofResource\" (Indicator: \"SizeofResource\"; File: \"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682\")\n Found reference to API \"FindResourceA\" (Indicator: \"FindResource\"; File: \"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682\")\n Found reference to API \"LockResource\" (Indicator: \"LockResource\"; File: \"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682\")\n Found reference to API \"FindResourceA\" (Indicator: \"FindResource\"; Source: \"00000000-00008160.00000001.176957.0041E000.00000004.mdmp\")\n Found reference to API \"LoadResource\" (Indicator: \"LoadResource\"; Source: \"00000000-00008160.00000001.176957.0041E000.00000004.mdmp\")\n Found reference to API \"LockResource\" (Indicator: \"LockResource\"; Source: \"00000000-00008160.00000001.176957.0041E000.00000004.mdmp\")\n Found reference to API \"SizeofResource\" (Indicator: \"SizeofResource\"; Source: \"00000000-00008160.00000001.176957.0041E000.00000004.mdmp\")"
+      },
+      {
+        "name": "Loads modules at runtime",
+        "threat_level": 0,
+        "category": "General",
+        "description": "\"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682.exe\" loaded module \"API-MS-WIN-CORE-SYNCH-L1-2-0\" at base 74a90000\n \"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682.exe\" loaded module \"API-MS-WIN-CORE-FIBERS-L1-1-1\" at base 74a90000\n \"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682.exe\" loaded module \"API-MS-WIN-CORE-LOCALIZATION-L1-2-1\" at base 74a90000\n \"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682.exe\" loaded module \"KERNEL32\" at base 75250000\n \"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682.exe\" loaded module \"%WINDIR%\\TEMP\\VXOLE32.DLL\" at base 72d60000\n \"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682.exe\" loaded module \"EXT-MS-WIN-KERNEL32-ERRORHANDLING-L1-1-0.DLL\" at base 75250000"
+      },
+      {
+        "name": "Calls an API typically used to load libraries",
+        "threat_level": 0,
+        "category": "General",
+        "description": "\"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682.exe\" called \"LoadLibrary\" with a parameter api-ms-win-core-synch-l1-2-0 (UID: 00000000-00008160)\n \"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682.exe\" called \"LoadLibrary\" with a parameter api-ms-win-core-fibers-l1-1-1 (UID: 00000000-00008160)\n \"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682.exe\" called \"LoadLibrary\" with a parameter api-ms-win-core-localization-l1-2-1 (UID: 00000000-00008160)\n \"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682.exe\" called \"LoadLibrary\" with a parameter kernel32 (UID: 00000000-00008160)"
+      },
+      {
+        "name": "Loads the RPC (Remote Procedure Call) module DLL",
+        "threat_level": 0,
+        "category": "General",
+        "description": "\"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682.exe\" loaded module \"%WINDIR%\\SysWOW64\\rpcrt4.dll\" at 748A0000"
+      },
+      {
+        "name": "Reads information about supported languages",
+        "threat_level": 0,
+        "category": "General",
+        "description": "\"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682.exe\" (Path: \"HKLM\\SYSTEM\\CONTROLSET001\\CONTROL\\NLS\\CUSTOMLOCALE\"; Key: \"EMPTY\")"
+      },
+      {
+        "name": "Spawns new processes that are not known child processes",
+        "threat_level": 0,
+        "category": "General",
+        "description": "Spawned process \"WerFault.exe\" with commandline \"-pss -s 460 -p 8160 -ip 8160\" (UID: 00000000-00005088)\n Spawned process \"WerFault.exe\" with commandline \"-u -p 8160 -s 520\" (UID: 00000000-00001420)\n Spawned process \"WerFault.exe\" with commandline \"-pss -s 512 -p 8160 -ip 8160\" (UID: 00000000-00004564)\n Spawned process \"WerFault.exe\" with commandline \"-pss -s 456 -p 8160 -ip 8160\" (UID: 00000000-00004904)\n Spawned process \"WerFault.exe\" with commandline \"-u -p 8160 -s 572\" (UID: 00000000-00007540)\n Spawned process \"WerFault.exe\" with commandline \"-u -p 8160 -s 548\" (UID: 00000000-00007272)\n Spawned process \"WerFault.exe\" with commandline \"-u -p 8160 -s 572\" (UID: 00000000-00004504)"
+      },
+      {
+        "name": "Spawns new processes",
+        "threat_level": 0,
+        "category": "General",
+        "description": "Spawned process \"WerFault.exe\" with commandline \"-pss -s 460 -p 8160 -ip 8160\" (UID: 00000000-00005088)\n Spawned process \"WerFault.exe\" with commandline \"-u -p 8160 -s 520\" (UID: 00000000-00001420)\n Spawned process \"WerFault.exe\" with commandline \"-pss -s 512 -p 8160 -ip 8160\" (UID: 00000000-00004564)\n Spawned process \"WerFault.exe\" with commandline \"-pss -s 456 -p 8160 -ip 8160\" (UID: 00000000-00004904)\n Spawned process \"WerFault.exe\" with commandline \"-u -p 8160 -s 572\" (UID: 00000000-00007540)\n Spawned process \"WerFault.exe\" with commandline \"-u -p 8160 -s 548\" (UID: 00000000-00007272)\n Spawned process \"WerFault.exe\" with commandline \"-u -p 8160 -s 572\" (UID: 00000000-00004504)"
+      }
+    ],
+    "processes": [],
+    "network": {
+      "domains": [],
+      "hosts": [],
+      "compromised_hosts": [],
+      "total_connections": 0
+    },
+    "report_url": "https://hybrid-analysis.com/sample/b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682",
+    "job_id": "691e35572654486191010bcc",
+    "environment": "Windows 10 64-bit",
+    "analysis_time": "2025-11-20T08:04:53.006694Z"
+  }
+}

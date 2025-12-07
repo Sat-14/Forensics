@@ -1,0 +1,92 @@
+{
+  "metadata": {},
+  "case_info": {
+    "case_number": "CASE-2024-001",
+    "case_name": "Ransomware Investigation",
+    "examiner": "John Doe",
+    "organization": "ZIWIZ Forensics Lab",
+    "description": "Investigation of ransomware attack on corporate network",
+    "report_date": "2025-11-14 19:02:11 UTC"
+  },
+  "executive_summary": {
+    "summary": "A sophisticated ransomware attack was detected on November 1, 2024. The malware encrypted critical files and demanded payment in cryptocurrency. Forensic analysis identified the attack vector and IOCs.",
+    "key_findings": [
+      "Ransomware deployed via phishing email",
+      "Malware exfiltrated data before encryption",
+      "C2 communication detected to known malicious IP",
+      "Backup systems were also targeted"
+    ],
+    "threat_level": "HIGH",
+    "incident_type": "Ransomware"
+  },
+  "technical_findings": [
+    {
+      "category": "Malware Analysis",
+      "title": "Ransomware Executable Identified",
+      "description": "Malicious executable 'malware.exe' found in Downloads folder. SHA-256 hash matches known ransomware variant.",
+      "severity": "HIGH",
+      "evidence": [
+        "malware.exe",
+        "README_DECRYPT.txt"
+      ],
+      "timestamp": "2025-11-14T19:02:11.113370Z"
+    },
+    {
+      "category": "Network Analysis",
+      "title": "Command and Control Communication",
+      "description": "Network logs show communication to IP 192.168.1.100 on port 8080. This IP is associated with ransomware C2 infrastructure.",
+      "severity": "HIGH",
+      "evidence": [],
+      "timestamp": "2025-11-14T19:02:11.113381Z"
+    }
+  ],
+  "evidence_list": [
+    {
+      "file_name": "malware.exe",
+      "file_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "file_size": 45234,
+      "collected_date": "2024-11-01 12:15:00 UTC",
+      "description": "Ransomware executable",
+      "category": "Malware"
+    }
+  ],
+  "timeline": [
+    {
+      "timestamp": "2024-11-01 12:15:00 UTC",
+      "event_type": "File Created",
+      "description": "malware.exe created in Downloads folder",
+      "source": "MFT Timeline"
+    }
+  ],
+  "iocs": [
+    {
+      "type": "File Hash",
+      "value": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "description": "Ransomware executable SHA-256",
+      "confidence": "HIGH"
+    },
+    {
+      "type": "IP Address",
+      "value": "192.168.1.100",
+      "description": "C2 server IP",
+      "confidence": "MEDIUM"
+    }
+  ],
+  "mitre_techniques": [
+    {
+      "id": "T1486",
+      "name": "Data Encrypted for Impact",
+      "tactic": "Impact",
+      "description": "Ransomware encrypted files"
+    }
+  ],
+  "recommendations": [
+    {
+      "category": "Security Controls",
+      "title": "Implement Email Security Gateway",
+      "description": "Deploy advanced email security solution to detect phishing attempts",
+      "priority": "HIGH"
+    }
+  ],
+  "appendix": []
+}

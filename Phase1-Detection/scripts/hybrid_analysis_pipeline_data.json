@@ -1,0 +1,187 @@
+{
+  "hybrid_analysis": {
+    "verdict": "malicious",
+    "is_malicious": true,
+    "threat_score": 100,
+    "threat_level": 2,
+    "av_detect": 87,
+    "vx_family": "Trojan.DownLoad3",
+    "classification_tags": [],
+    "job_id": "691e35572654486191010bcc",
+    "report_url": "https://hybrid-analysis.com/sample/b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682",
+    "environment": "Windows 10 64 bit",
+    "analysis_time": "2025-11-19T21:23:36+00:00",
+    "mitre_techniques": [
+      {
+        "id": "T1106",
+        "technique": "Native API",
+        "tactic": "Execution",
+        "malicious_count": 0,
+        "suspicious_count": 3
+      },
+      {
+        "id": "T1059.003",
+        "technique": "Windows Command Shell",
+        "tactic": "Execution",
+        "malicious_count": 0,
+        "suspicious_count": 0
+      },
+      {
+        "id": "T1129",
+        "technique": "Shared Modules",
+        "tactic": "Execution",
+        "malicious_count": 0,
+        "suspicious_count": 0
+      },
+      {
+        "id": "T1543.003",
+        "technique": "Windows Service",
+        "tactic": "Persistence",
+        "malicious_count": 0,
+        "suspicious_count": 0
+      },
+      {
+        "id": "T1543",
+        "technique": "Create or Modify System Process",
+        "tactic": "Persistence",
+        "malicious_count": 0,
+        "suspicious_count": 0
+      },
+      {
+        "id": "T1055.003",
+        "technique": "Thread Execution Hijacking",
+        "tactic": "Privilege Escalation",
+        "malicious_count": 0,
+        "suspicious_count": 1
+      },
+      {
+        "id": "T1055.001",
+        "technique": "Dynamic-link Library Injection",
+        "tactic": "Privilege Escalation",
+        "malicious_count": 0,
+        "suspicious_count": 0
+      },
+      {
+        "id": "T1543.003",
+        "technique": "Windows Service",
+        "tactic": "Privilege Escalation",
+        "malicious_count": 0,
+        "suspicious_count": 0
+      },
+      {
+        "id": "T1055.015",
+        "technique": "ListPlanting",
+        "tactic": "Privilege Escalation",
+        "malicious_count": 0,
+        "suspicious_count": 0
+      },
+      {
+        "id": "T1055.011",
+        "technique": "Extra Window Memory Injection",
+        "tactic": "Privilege Escalation",
+        "malicious_count": 0,
+        "suspicious_count": 1
+      }
+    ],
+    "signatures": [
+      {
+        "name": "Contains ability to create/open files (API string)",
+        "threat_level": 0,
+        "category": "General",
+        "description": "Found reference to API \"CreateFileA\" (Indicator: \"CreateFile\"; File: \"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682\")\n Found reference to API \"CreateFileA\" (Indicator: \"CreateFile\"; Source: \"00000000-00008160.00000001.176957.0041E000.00000004.mdmp\")"
+      },
+      {
+        "name": "Contains ability to execute an application (API string)",
+        "threat_level": 0,
+        "category": "General",
+        "description": "Found reference to API \"ShellExecuteA\" (Indicator: \"ShellExecute\"; File: \"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682\")\n Found reference to API \"ShellExecuteA\" (Indicator: \"ShellExecute\"; Source: \"00000000-00008160.00000001.176957.0041E000.00000004.mdmp\")"
+      },
+      {
+        "name": "Contains registry location strings",
+        "threat_level": 0,
+        "category": "General",
+        "description": "\"/c reg add$\"HKCU\\SOFTWARE\" in Source: b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682, \"/c reg add$\"HKCU\\SOFTWARE\" in Source: 00000000-00008160.00000000.176817.00416000.00000002.mdmp"
+      },
+      {
+        "name": "Able to retrieve command line parameters of the running process",
+        "threat_level": 0,
+        "category": "General",
+        "description": "Found string \"GetCommandLineA\" (Source: \"00000000-00008160.00000001.176957.0041E000.00000004.mdmp\")"
+      },
+      {
+        "name": "Loads the Bcrypt module DLL",
+        "threat_level": 0,
+        "category": "General",
+        "description": "\"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682.exe\" loaded module \"%WINDIR%\\SysWOW64\\bcryptprimitives.dll\" at 76EE0000"
+      },
+      {
+        "name": "Uses 32 bit executable PE",
+        "threat_level": 0,
+        "category": "General",
+        "description": "\"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682\" has flags like  IMAGE_FILE_32BIT_MACHINE\n IMAGE_FILE_EXECUTABLE"
+      },
+      {
+        "name": "PE file entrypoint instructions",
+        "threat_level": 0,
+        "category": "General",
+        "description": "\"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682\" file has an entrypoint instructions - \"sub\tesp, 0x1c,mov\tdword ptr [esp], 2,call\tdword ptr [0x41f398],call\t0x401000,lea\tesi, [esi],lea\tedi, [edi],mov\teax, dword ptr [0x41f3c8],jmp\teax,mov\tesi, esi,lea\tedi, [edi],mov\teax, dword ptr [0x41f3b8],jmp\teax,nop\t,nop\t,nop\t,nop\t,nop\t,nop\t,nop\t,nop\t,nop\t,mov\teax, dword ptr [0x415460],test\teax, eax,je\t0x40132a,push\tebp,mov\tebp, esp,sub\tesp, 0x18,mov\tdword ptr [esp], 0x416000,call\t0x402660,mov\tedx, 0,sub\tesp, 4,\""
+      },
+      {
+        "name": "Contains ability to set/get the last-error code for a calling thread (API string)",
+        "threat_level": 0,
+        "category": "General",
+        "description": "Found reference to API \"GetLastError\" (Indicator: \"GetLastError\"; File: \"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682\")\n Found reference to API \"SetLastError\" (Indicator: \"SetLastError\"; File: \"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682\")\n Found reference to API \"GetLastError\" (Indicator: \"GetLastError\"; Source: \"00000000-00008160.00000001.176957.0041E000.00000004.mdmp\")\n Found reference to API \"SetLastError\" (Indicator: \"SetLastError\"; Source: \"00000000-00008160.00000001.176957.0041E000.00000004.mdmp\")"
+      },
+      {
+        "name": "Contains ability to find and load resources of specific modules (API string)",
+        "threat_level": 0,
+        "category": "General",
+        "description": "Found reference to API \"LoadResource\" (Indicator: \"LoadResource\"; File: \"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682\")\n Found reference to API \"SizeofResource\" (Indicator: \"SizeofResource\"; File: \"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682\")\n Found reference to API \"FindResourceA\" (Indicator: \"FindResource\"; File: \"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682\")\n Found reference to API \"LockResource\" (Indicator: \"LockResource\"; File: \"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682\")\n Found reference to API \"FindResourceA\" (Indicator: \"FindResource\"; Source: \"00000000-00008160.00000001.176957.0041E000.00000004.mdmp\")\n Found reference to API \"LoadResource\" (Indicator: \"LoadResource\"; Source: \"00000000-00008160.00000001.176957.0041E000.00000004.mdmp\")\n Found reference to API \"LockResource\" (Indicator: \"LockResource\"; Source: \"00000000-00008160.00000001.176957.0041E000.00000004.mdmp\")\n Found reference to API \"SizeofResource\" (Indicator: \"SizeofResource\"; Source: \"00000000-00008160.00000001.176957.0041E000.00000004.mdmp\")"
+      },
+      {
+        "name": "Loads modules at runtime",
+        "threat_level": 0,
+        "category": "General",
+        "description": "\"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682.exe\" loaded module \"API-MS-WIN-CORE-SYNCH-L1-2-0\" at base 74a90000\n \"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682.exe\" loaded module \"API-MS-WIN-CORE-FIBERS-L1-1-1\" at base 74a90000\n \"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682.exe\" loaded module \"API-MS-WIN-CORE-LOCALIZATION-L1-2-1\" at base 74a90000\n \"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682.exe\" loaded module \"KERNEL32\" at base 75250000\n \"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682.exe\" loaded module \"%WINDIR%\\TEMP\\VXOLE32.DLL\" at base 72d60000\n \"b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682.exe\" loaded module \"EXT-MS-WIN-KERNEL32-ERRORHANDLING-L1-1-0.DLL\" at base 75250000"
+      }
+    ],
+    "processes": [
+      {
+        "name": "b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682.exe",
+        "normalized_path": "C:\\b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682.exe",
+        "command_line": null,
+        "pid": null
+      },
+      {
+        "name": "WerFault.exe",
+        "normalized_path": "%WINDIR%\\SysWOW64\\WerFault.exe",
+        "command_line": "-u -p 8160 -s 520",
+        "pid": null
+      },
+      {
+        "name": "WerFault.exe",
+        "normalized_path": "%WINDIR%\\SysWOW64\\WerFault.exe",
+        "command_line": "-u -p 8160 -s 572",
+        "pid": null
+      },
+      {
+        "name": "WerFault.exe",
+        "normalized_path": "%WINDIR%\\SysWOW64\\WerFault.exe",
+        "command_line": "-u -p 8160 -s 548",
+        "pid": null
+      },
+      {
+        "name": "WerFault.exe",
+        "normalized_path": "%WINDIR%\\SysWOW64\\WerFault.exe",
+        "command_line": "-u -p 8160 -s 572",
+        "pid": null
+      }
+    ],
+    "network": {
+      "domains": [],
+      "hosts": [],
+      "compromised_hosts": [],
+      "total_connections": 0
+    }
+  }
+}

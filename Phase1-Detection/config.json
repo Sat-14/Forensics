@@ -1,0 +1,158 @@
+{
+  "phase1_config": {
+    "version": "1.0.0",
+    "description": "Phase 1: Detection and Quarantine Configuration",
+
+    "paths": {
+      "quarantine_dir": "./quarantine",
+      "audit_logs": "./audit-logs",
+      "yara_rules": "./yara-rules",
+      "ml_models": "./ml-detection/models",
+      "volatility_plugins": "./volatility/plugins",
+      "sandbox_output": "./sandbox/output",
+      "temp_analysis": "./temp"
+    },
+
+    "clamav": {
+      "enabled": true,
+      "database_path": "/var/lib/clamav",
+      "update_frequency": "daily",
+      "scan_timeout": 300,
+      "max_file_size": "100M",
+      "max_scan_size": "500M"
+    },
+
+    "ml_detection": {
+      "enabled": true,
+      "models": {
+        "pe_malware": {
+          "enabled": true,
+          "model_path": "./ml-detection/models/pe_detector.h5",
+          "threshold": 0.85,
+          "architecture": "MalConv",
+          "input_size": 4096
+        },
+        "random_forest": {
+          "enabled": true,
+          "model_path": "./ml-detection/models/rf_classifier.pkl",
+          "threshold": 0.90,
+          "features": "pe_headers"
+        }
+      },
+      "preprocessing": {
+        "normalize": true,
+        "feature_extraction": "automatic"
+      }
+    },
+
+    "volatility": {
+      "enabled": true,
+      "profiles_path": "./volatility/profiles",
+      "plugins": [
+        "windows.pslist.PsList",
+        "windows.pstree.PsTree",
+        "windows.netscan.NetScan",
+        "windows.malfind.Malfind",
+        "windows.dlllist.DllList",
+        "windows.handles.Handles"
+      ],
+      "output_format": "json"
+    },
+
+    "yara": {
+      "enabled": true,
+      "rules_repo": "https://github.com/Yara-Rules/rules",
+      "rule_categories": [
+        "malware",
+        "antidebug_antivm",
+        "crypto",
+        "packer",
+        "exploit_kit",
+        "webshell"
+      ],
+      "fast_mode": false,
+      "timeout": 60
+    },
+
+    "sandbox": {
+      "enabled": true,
+      "type": "docker",
+      "timeout": 300,
+      "network_isolation": true,
+      "snapshot_memory": true,
+      "capture_network": true,
+      "analysis_depth": "full"
+    },
+
+    "virustotal": {
+      "enabled": false,
+      "api_key": "YOUR_API_KEY_HERE",
+      "rate_limit": 4,
+      "timeout": 30,
+      "use_for_validation": true
+    },
+
+    "hybrid_analysis": {
+      "enabled": true,
+      "api_key": "ixw9zfc5afa64728y9xtxx0q0c97e76724l0xm885957752a8hb3e0j715258998",
+      "default_environment": "win10_64",
+      "check_existing": true,
+      "submit_new": true,
+      "max_wait_seconds": 120,
+      "timeout": 30
+    },
+
+    "quarantine": {
+      "auto_quarantine": true,
+      "encryption": true,
+      "retention_days": 90,
+      "password_protect": true,
+      "metadata_storage": "sqlite"
+    },
+
+    "audit_logging": {
+      "enabled": true,
+      "level": "INFO",
+      "format": "json",
+      "cryptographic_chain": true,
+      "tamper_proof": true,
+      "storage": "postgresql",
+      "retention_days": 365
+    },
+
+    "alerts": {
+      "enabled": true,
+      "severity_levels": ["critical", "high", "medium", "low"],
+      "notification_methods": ["email", "syslog", "webhook"],
+      "email": {
+        "smtp_server": "smtp.example.com",
+        "smtp_port": 587,
+        "from_address": "alerts@example.com",
+        "to_addresses": ["security@example.com"]
+      }
+    },
+
+    "performance": {
+      "max_concurrent_scans": 4,
+      "max_memory_usage": "4G",
+      "parallel_processing": true,
+      "cache_results": true,
+      "cache_ttl": 3600
+    },
+
+    "integration": {
+      "rest_api": {
+        "enabled": true,
+        "host": "0.0.0.0",
+        "port": 5001,
+        "authentication": true
+      },
+      "siem_integration": {
+        "enabled": false,
+        "type": "syslog",
+        "host": "siem.example.com",
+        "port": 514
+      }
+    }
+  }
+}

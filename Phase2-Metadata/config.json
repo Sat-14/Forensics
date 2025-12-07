@@ -1,0 +1,243 @@
+{
+  "phase2_config": {
+    "version": "1.0.0",
+    "description": "Phase 2: Metadata Extraction Configuration",
+
+    "paths": {
+      "output_dir": "./output",
+      "reports_dir": "./reports",
+      "exif_output": "./output/exif",
+      "pe_analysis_output": "./output/pe-analysis",
+      "browser_forensics_output": "./output/browser",
+      "log_analysis_output": "./output/logs",
+      "temp_dir": "./temp"
+    },
+
+    "exiftool": {
+      "enabled": true,
+      "binary_path": "exiftool",
+      "extract_thumbnails": true,
+      "show_duplicates": false,
+      "formats": [
+        "jpg", "jpeg", "png", "gif", "bmp", "tiff",
+        "pdf", "doc", "docx", "xls", "xlsx",
+        "mp4", "avi", "mov", "mp3", "wav"
+      ],
+      "gps_coordinates": true,
+      "camera_info": true,
+      "timestamps": true
+    },
+
+    "pe_analysis": {
+      "enabled": true,
+      "tools": {
+        "pefile": {
+          "enabled": true,
+          "extract_imports": true,
+          "extract_exports": true,
+          "extract_resources": true,
+          "calculate_hashes": true,
+          "hash_algorithms": ["md5", "sha1", "sha256", "imphash"]
+        },
+        "peframe": {
+          "enabled": true,
+          "detect_packers": true,
+          "anti_debug_check": true,
+          "anti_vm_check": true,
+          "crypto_constants": true,
+          "suspicious_api": true
+        },
+        "manalyze": {
+          "enabled": false,
+          "plugins": [
+            "imports",
+            "resources",
+            "authenticode",
+            "virustotal",
+            "packer_detector"
+          ]
+        }
+      },
+      "output_formats": ["json", "csv", "xml"]
+    },
+
+    "browser_forensics": {
+      "enabled": true,
+      "browsers": {
+        "chrome": {
+          "enabled": true,
+          "profile_paths": [
+            "%LOCALAPPDATA%\\Google\\Chrome\\User Data",
+            "~/.config/google-chrome"
+          ],
+          "artifacts": [
+            "history",
+            "downloads",
+            "cookies",
+            "cache",
+            "bookmarks",
+            "autofill",
+            "extensions"
+          ]
+        },
+        "firefox": {
+          "enabled": true,
+          "profile_paths": [
+            "%APPDATA%\\Mozilla\\Firefox\\Profiles",
+            "~/.mozilla/firefox"
+          ],
+          "artifacts": [
+            "history",
+            "downloads",
+            "cookies",
+            "bookmarks",
+            "form_history"
+          ]
+        },
+        "edge": {
+          "enabled": true,
+          "profile_paths": [
+            "%LOCALAPPDATA%\\Microsoft\\Edge\\User Data"
+          ],
+          "artifacts": [
+            "history",
+            "downloads",
+            "cookies"
+          ]
+        }
+      },
+      "threat_detection": {
+        "enabled": true,
+        "check_xss": true,
+        "check_sqli": true,
+        "check_phishing": true,
+        "check_malware_urls": true,
+        "virustotal_integration": false
+      }
+    },
+
+    "zone_identifier": {
+      "enabled": true,
+      "scan_ads": true,
+      "extract_zone_info": true,
+      "identify_downloads": true,
+      "referrer_url": true
+    },
+
+    "log_analysis": {
+      "enabled": true,
+      "elk_stack": {
+        "enabled": false,
+        "elasticsearch": {
+          "host": "localhost",
+          "port": 9200,
+          "index_prefix": "forensics-",
+          "authentication": false
+        },
+        "logstash": {
+          "host": "localhost",
+          "port": 5044
+        },
+        "kibana": {
+          "host": "localhost",
+          "port": 5601
+        }
+      },
+      "graylog": {
+        "enabled": false,
+        "host": "localhost",
+        "port": 12201,
+        "protocol": "GELF"
+      },
+      "log_sources": [
+        "system",
+        "application",
+        "security",
+        "web_server",
+        "database"
+      ],
+      "retention_days": 90
+    },
+
+    "output_formats": {
+      "default": "json",
+      "available": ["json", "csv", "xml", "html", "sqlite"],
+      "json": {
+        "pretty_print": true,
+        "ensure_ascii": false
+      },
+      "csv": {
+        "delimiter": ",",
+        "include_header": true
+      },
+      "html": {
+        "template": "default",
+        "include_css": true,
+        "interactive": true
+      }
+    },
+
+    "hash_calculation": {
+      "enabled": true,
+      "algorithms": ["md5", "sha1", "sha256", "sha512"],
+      "calculate_on_extraction": true,
+      "verify_integrity": true
+    },
+
+    "correlation": {
+      "enabled": true,
+      "correlate_with_phase1": true,
+      "timeline_generation": true,
+      "link_artifacts": true
+    },
+
+    "performance": {
+      "parallel_processing": true,
+      "max_workers": 4,
+      "batch_size": 100,
+      "cache_enabled": true,
+      "cache_ttl": 3600
+    },
+
+    "database": {
+      "type": "sqlite",
+      "path": "./output/metadata.db",
+      "tables": {
+        "exif_data": true,
+        "pe_analysis": true,
+        "browser_history": true,
+        "log_entries": true
+      },
+      "indexing": true
+    },
+
+    "reporting": {
+      "enabled": true,
+      "auto_generate": true,
+      "formats": ["html", "pdf", "json"],
+      "include_charts": true,
+      "include_timeline": true,
+      "template": "forensic_report"
+    },
+
+    "integration": {
+      "rest_api": {
+        "enabled": true,
+        "host": "0.0.0.0",
+        "port": 5002,
+        "authentication": true
+      },
+      "phase1_integration": {
+        "enabled": true,
+        "phase1_api": "http://localhost:5001"
+      }
+    },
+
+    "security": {
+      "encrypt_output": false,
+      "access_control": true,
+      "audit_logging": true,
+      "chain_of_custody": true
+    }
+  }
+}

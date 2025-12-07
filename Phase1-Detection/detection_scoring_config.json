@@ -1,0 +1,279 @@
+{
+  "version": "1.0",
+  "description": "ZIWIZ Detection Scoring Configuration - Confidence-based malware detection system",
+  "last_updated": "2025-11-19",
+
+  "scoring_rules": {
+    "description": "Point values for each detection method. Total points determine final verdict.",
+
+    "yara": {
+      "description": "YARA signature-based detection",
+      "points_per_match": 40,
+      "trusted": true,
+      "can_detect_alone": true,
+      "reasoning": "YARA rules are curated and highly specific. Any match indicates known malware pattern."
+    },
+
+    "virustotal": {
+      "description": "VirusTotal multi-engine reputation check",
+      "detection_threshold_percent": 10,
+      "points_if_above_threshold": 40,
+      "points_if_below_threshold": 0,
+      "trusted": true,
+      "can_detect_alone": true,
+      "reasoning": "Multiple AV engines agreeing (>10%) indicates strong consensus on malware."
+    },
+
+    "pe_analyzer": {
+      "description": "Windows PE executable static analysis",
+      "thresholds": {
+        "high": {
+          "score_threshold": 70,
+          "points": 30,
+          "reasoning": "High PE suspicion score indicates multiple suspicious characteristics (dangerous APIs, high entropy sections, packer signatures)."
+        },
+        "moderate": {
+          "score_threshold": 50,
+          "points": 15,
+          "reasoning": "Moderate suspicion score indicates some concerning features but not definitively malicious."
+        },
+        "low": {
+          "score_threshold": 0,
+          "points": 0,
+          "reasoning": "Low scores indicate normal PE characteristics."
+        }
+      },
+      "can_detect_alone": false,
+      "reasoning": "PE analysis alone can flag legitimate software (e.g., debuggers, packers). Requires corroboration."
+    },
+
+    "apk_analyzer": {
+      "description": "Android APK static analysis",
+      "thresholds": {
+        "high": {
+          "score_threshold": 70,
+          "points": 30,
+          "reasoning": "High APK suspicion indicates dangerous permissions or suspicious components."
+        },
+        "moderate": {
+          "score_threshold": 50,
+          "points": 15,
+          "reasoning": "Moderate suspicion may be legitimate app requesting sensitive permissions."
+        }
+      },
+      "can_detect_alone": false,
+      "reasoning": "Many legitimate apps request permissions that appear suspicious in isolation."
+    },
+
+    "statistical_analysis": {
+      "description": "Research Method 1: Statistical byte-level analysis (Tabish et al.)",
+      "methodology": "13 statistical features (Simpson's Index, Entropy, KL Divergence, etc.) across 1-4 grams per 1KB block",
+      "block_threshold_percent": 50,
+      "thresholds": {
+        "high": {
+          "score_threshold": 70,
+          "points": 25,
+          "reasoning": "High malicious block ratio (≥70%) with strong statistical deviation indicates malware obfuscation patterns."
+        },
+        "moderate": {
+          "score_threshold": 0,
+          "points": 15,
+          "reasoning": "Moderate malicious ratio (50-69%) suggests possible malware but could be legitimate compressed/encrypted data."
+        }
+      },
+      "can_detect_alone": false,
+      "research_paper": "Tabish et al., 'Malware Detection using Statistical Analysis of Byte-Level File Content'",
+      "reasoning": "Statistical patterns can flag compressed archives and encrypted files. Needs confirmation from other methods."
+    },
+
+    "android_doc2vec": {
+      "description": "Research Method 2: Android Doc2Vec analysis (Raghav)",
+      "methodology": "Doc2Vec (PV-DM + PV-DBOW) vectorization of AndroidManifest.xml and classes.dex",
+      "vector_size": 400,
+      "thresholds": {
+        "high": {
+          "score_threshold": 70,
+          "points": 30,
+          "reasoning": "High Doc2Vec suspicion indicates APK structure similar to known malware families."
+        },
+        "moderate": {
+          "score_threshold": 0,
+          "points": 20,
+          "reasoning": "Moderate suspicion may indicate app using common libraries or frameworks."
+        }
+      },
+      "can_detect_alone": false,
+      "research_paper": "Raghav, 'Static Analysis for Android Malware detection using document vectors'",
+      "reasoning": "NLP-based analysis can flag legitimate apps with similar code patterns. Requires additional evidence."
+    },
+
+    "ml_classifier": {
+      "description": "Machine Learning classifier (Random Forest)",
+      "points_if_malicious": 20,
+      "points_if_benign": 0,
+      "can_detect_alone": false,
+      "reasoning": "ML models can have false positives. Used as supporting evidence only.",
+      "note": "ML detection is processed separately after Phase 1 scoring"
+    }
+  },
+
+  "detection_thresholds": {
+    "description": "Total points required for final verdict",
+
+    "malware_threshold": {
+      "points": 40,
+      "reasoning": "Requires either one trusted scanner (YARA/VirusTotal) OR multiple weak signals combining to 40+ points",
+      "examples": [
+        "YARA match (40) = MALWARE",
+        "VirusTotal >10% (40) = MALWARE",
+        "PE High (30) + Statistical High (25) = 55 = MALWARE",
+        "PE Moderate (15) + Statistical Moderate (15) = 30 = CLEAN (below threshold)"
+      ]
+    },
+
+    "risk_levels": {
+      "high": {
+        "points_threshold": 70,
+        "description": "Multiple strong detections or highly trusted scanner with corroboration",
+        "examples": [
+          "YARA (40) + PE High (30) = 70",
+          "VirusTotal (40) + Statistical High (25) = 65+ with additional signals"
+        ]
+      },
+      "medium": {
+        "points_threshold": 40,
+        "description": "Single trusted scanner OR multiple supporting signals",
+        "examples": [
+          "YARA alone (40)",
+          "PE High (30) + Statistical Moderate (15) = 45"
+        ]
+      },
+      "low": {
+        "points_threshold": 0,
+        "description": "Below malware threshold, considered clean",
+        "examples": [
+          "PE Moderate (15) + Statistical Low (0) = 15"
+        ]
+      }
+    }
+  },
+
+  "scoring_examples": {
+    "description": "Real-world examples of how scoring works",
+
+    "example_1_eicar_test": {
+      "file": "EICAR test signature",
+      "detections": {
+        "yara": {"status": "detected", "points": 40},
+        "pe": {"status": "n/a", "points": 0},
+        "statistical": {"status": "clean", "points": 0},
+        "virustotal": {"status": "not_checked", "points": 0}
+      },
+      "total_points": 40,
+      "verdict": "MALWARE",
+      "risk_level": "MEDIUM",
+      "confidence": "40%"
+    },
+
+    "example_2_packed_malware": {
+      "file": "Packed/obfuscated malware",
+      "detections": {
+        "yara": {"status": "detected", "points": 40, "matches": ["packer_upx", "crypto_constants"]},
+        "pe": {"status": "high_suspicion", "score": 85, "points": 30},
+        "statistical": {"status": "malicious", "score": 80, "malicious_ratio": "65%", "points": 25},
+        "virustotal": {"status": "detected", "detection_ratio": "45/70", "points": 40}
+      },
+      "total_points": 135,
+      "verdict": "MALWARE",
+      "risk_level": "HIGH",
+      "confidence": "100% (capped)",
+      "note": "Multiple strong signals indicate definite malware"
+    },
+
+    "example_3_legitimate_compressed": {
+      "file": "Legitimate compressed installer",
+      "detections": {
+        "yara": {"status": "clean", "points": 0},
+        "pe": {"status": "moderate", "score": 55, "points": 15, "reason": "High entropy sections"},
+        "statistical": {"status": "clean", "malicious_ratio": "35%", "points": 0},
+        "virustotal": {"status": "clean", "detection_ratio": "2/70", "points": 0}
+      },
+      "total_points": 15,
+      "verdict": "CLEAN",
+      "risk_level": "LOW",
+      "confidence": "15%",
+      "note": "Compression causes some suspicion but below threshold"
+    },
+
+    "example_4_python_exe": {
+      "file": "Python interpreter (legitimate)",
+      "detections": {
+        "yara": {"status": "detected", "matches": ["anti_dbg"], "points": 40, "reason": "Debugging hooks"},
+        "pe": {"status": "clean", "score": 0, "points": 0},
+        "statistical": {"status": "clean", "malicious_ratio": "39.4%", "points": 0},
+        "ml": {"status": "flagged", "reason": "Anti-debugging detected"}
+      },
+      "total_points": 40,
+      "verdict": "MALWARE",
+      "risk_level": "MEDIUM",
+      "confidence": "40%",
+      "note": "FALSE POSITIVE - Legitimate debugger features flagged as suspicious",
+      "mitigation": "User should review YARA match context"
+    }
+  },
+
+  "tuning_guidelines": {
+    "description": "How to adjust scoring for your environment",
+
+    "increase_sensitivity": {
+      "description": "Detect more threats at risk of more false positives",
+      "adjustments": [
+        "Lower malware_threshold from 40 to 30",
+        "Increase points for statistical_analysis to 30/20",
+        "Lower PE high_threshold from 70 to 60",
+        "Accept VirusTotal detections at 5% instead of 10%"
+      ],
+      "use_case": "High-security environments, unknown file sources"
+    },
+
+    "decrease_sensitivity": {
+      "description": "Reduce false positives at risk of missing some threats",
+      "adjustments": [
+        "Raise malware_threshold from 40 to 50",
+        "Require YARA + one other detection (combined scoring)",
+        "Increase VirusTotal threshold to 20%",
+        "Ignore PE scores below 80"
+      ],
+      "use_case": "Trusted development environments, internal tools"
+    },
+
+    "balanced_default": {
+      "description": "Current production-ready configuration",
+      "malware_threshold": 40,
+      "reasoning": "Requires one trusted scanner OR multiple supporting signals. Balances detection and false positive rates."
+    }
+  },
+
+  "scanner_weights_summary": {
+    "description": "Quick reference for each scanner's maximum contribution",
+    "scanners": [
+      {"name": "YARA", "max_points": 40, "alone_sufficient": true},
+      {"name": "VirusTotal (>10%)", "max_points": 40, "alone_sufficient": true},
+      {"name": "PE High (≥70)", "max_points": 30, "alone_sufficient": false},
+      {"name": "APK High (≥70)", "max_points": 30, "alone_sufficient": false},
+      {"name": "Statistical High (≥70)", "max_points": 25, "alone_sufficient": false},
+      {"name": "Doc2Vec High (≥70)", "max_points": 30, "alone_sufficient": false},
+      {"name": "PE Moderate (≥50)", "max_points": 15, "alone_sufficient": false},
+      {"name": "Statistical Moderate", "max_points": 15, "alone_sufficient": false},
+      {"name": "Doc2Vec Moderate", "max_points": 20, "alone_sufficient": false}
+    ]
+  },
+
+  "implementation_notes": {
+    "location": "Phase1-Detection/scripts/enhanced_detector.py",
+    "lines": "864-916",
+    "algorithm": "Additive confidence scoring with threshold-based verdict",
+    "transparency": "All points and reasoning shown in reports under 'threat_indicators'",
+    "override": "ML classifier can independently flag malware after Phase 1 scoring completes"
+  }
+}

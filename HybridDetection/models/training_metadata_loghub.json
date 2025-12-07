@@ -1,0 +1,13 @@
+{
+  "training_date": "2025-11-19T21:54:54.423564",
+  "data_source": "Loghub Linux System Logs",
+  "num_benign_logs": 9958,
+  "num_benign_graphs": 100,
+  "num_malicious_scenarios": 20,
+  "total_vector_db_logs": 2023,
+  "model_parameters": {
+    "embedding_dim": 256,
+    "n_clusters": 15,
+    "anomaly_threshold": 2.5
+  }
+}

@@ -1,0 +1,47 @@
+# Phase 4: Forensic Reporting - Python Dependencies
+
+# Template Engine and Report Generation
+jinja2>=3.1.0              # HTML template rendering
+reportlab>=4.0.0           # PDF generation
+markdown>=3.5.0            # Markdown to HTML conversion
+weasyprint>=60.0           # HTML to PDF (alternative to wkhtmltopdf)
+
+# Data Processing and Export
+pyyaml>=6.0.0             # YAML configuration support
+python-dateutil>=2.8.0     # Date/time manipulation
+pandas>=2.0.0             # Data manipulation and CSV/Excel export
+openpyxl>=3.1.0          # Excel workbook support
+xlsxwriter>=3.1.0         # Excel formatting
+
+# Cryptography and Security
+cryptography>=41.0.0       # Digital signatures, encryption, hashing
+hashlib                    # Built-in hash functions (MD5, SHA1, SHA256, SHA512)
+
+# Visualization
+plotly>=5.17.0            # Interactive charts and graphs
+matplotlib>=3.8.0          # Static charts
+pillow>=10.0.0            # Image processing
+
+# Database
+sqlite3                    # Built-in SQLite support
+
+# Threat Intelligence Formats
+stix2>=3.0.0              # STIX 2.1 format support
+taxii2-client>=2.3.0       # TAXII 2.x client
+mitreattack-python>=3.0.0  # MITRE ATT&CK framework
+
+# Utilities
+python-magic>=0.4.27       # File type detection
+pytz>=2023.3              # Timezone support
+uuid                       # Built-in UUID generation
+zipfile                    # Built-in ZIP compression
+tarfile                    # Built-in TAR compression
+
+# Web Framework (for REST API - optional)
+fastapi>=0.104.0          # REST API framework
+uvicorn>=0.24.0           # ASGI server
+pydantic>=2.5.0           # Data validation
+
+# Testing
+pytest>=7.4.0             # Testing framework
+pytest-cov>=4.1.0         # Code coverage

@@ -1,0 +1,59 @@
+{
+  "scan_info": {
+    "target_path": "test_samples",
+    "start_time": "2025-11-20T08:21:19.601547",
+    "end_time": "2025-11-20T08:21:59.614684",
+    "duration_seconds": 40.013137
+  },
+  "statistics": {
+    "total_scanned": 2,
+    "malware_detected": 1,
+    "clean_files": 1,
+    "errors": 0,
+    "timeouts": 0
+  },
+  "results": [
+    {
+      "file_path": "test_samples\\b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682",
+      "file_name": "b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682",
+      "file_size": 1578496,
+      "scan_time": "2025-11-20T08:21:54.222564",
+      "malware_detected": true,
+      "is_clean": false,
+      "status": "MALWARE",
+      "report_file": "C:\\Users\\pulak\\Desktop\\Cyber\\reports\\b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682_20251120_082154_MALWARE.json",
+      "exit_code": 0,
+      "reports": {
+        ".json": "C:\\Users\\pulak\\Desktop\\Cyber\\reports\\b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682_20251120_082154_MALWARE.json",
+        ".html": "C:\\Users\\pulak\\Desktop\\Cyber\\reports\\b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682_20251120_082154_MALWARE.html",
+        ".pdf": "C:\\Users\\pulak\\Desktop\\Cyber\\reports\\b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682_20251120_082154_MALWARE.pdf",
+        ".md": "C:\\Users\\pulak\\Desktop\\Cyber\\reports\\b330a8e4c627aec5b9874bc6b6b2ffdf43c33b3095ad7c79d1e16b3446e60682_20251120_082154_MALWARE.md"
+      },
+      "threat_level": "HIGH",
+      "techniques_observed": 12,
+      "ioc_count": 5,
+      "yara_matches": 1
+    },
+    {
+      "file_path": "test_samples\\version.txt",
+      "file_name": "version.txt",
+      "file_size": 36978,
+      "scan_time": "2025-11-20T08:21:59.613876",
+      "malware_detected": false,
+      "is_clean": true,
+      "status": "CLEAN",
+      "report_file": "C:\\Users\\pulak\\Desktop\\Cyber\\reports\\version_20251120_082159_CLEAN.json",
+      "exit_code": 0,
+      "reports": {
+        ".json": "C:\\Users\\pulak\\Desktop\\Cyber\\reports\\version_20251120_082159_CLEAN.json",
+        ".html": "C:\\Users\\pulak\\Desktop\\Cyber\\reports\\version_20251120_082159_CLEAN.html",
+        ".pdf": "C:\\Users\\pulak\\Desktop\\Cyber\\reports\\version_20251120_082159_CLEAN.pdf",
+        ".md": "C:\\Users\\pulak\\Desktop\\Cyber\\reports\\version_20251120_082159_CLEAN.md"
+      },
+      "threat_level": "HIGH",
+      "techniques_observed": 13,
+      "ioc_count": 5,
+      "yara_matches": 1
+    }
+  ]
+}

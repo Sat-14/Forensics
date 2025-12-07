@@ -1,0 +1,438 @@
+{
+  "metadata": {},
+  "case_info": {
+    "case_number": "CASE-20251206-024819",
+    "case_name": "Analysis of msedge.exe",
+    "examiner": "ZIWIZ Analyst",
+    "organization": "ZIWIZ Forensics Lab",
+    "description": "Automated forensic analysis using ZIWIZ framework"
+  },
+  "executive_summary": {
+    "summary": "Comprehensive forensic analysis detected 4 MITRE ATT&CK techniques across 2 timeline events. Threat level assessed as HIGH.",
+    "key_findings": [
+      "1 YARA rule matches detected",
+      "Malware is packed/obfuscated (entropy: 7.8)",
+      "File downloaded from external URL",
+      "ZORA AI predicts 20 likely next techniques"
+    ],
+    "threat_level": "HIGH",
+    "incident_type": "Ransomware"
+  },
+  "technical_findings": [
+    {
+      "category": "Malware Detection",
+      "title": "YARA Rule Match: Ransomware_Generic",
+      "description": "Generic ransomware indicators detected",
+      "severity": "HIGH",
+      "evidence": [],
+      "timestamp": "2025-12-06T02:48:19.507178Z"
+    },
+    {
+      "category": "Static Analysis",
+      "title": "Packed Executable Detected",
+      "description": "PE file appears to be packed or obfuscated (entropy: 7.8)",
+      "severity": "HIGH",
+      "evidence": [],
+      "timestamp": "2025-12-06T02:48:19.507184Z"
+    },
+    {
+      "category": "File Provenance",
+      "title": "File Downloaded from External URL",
+      "description": "File was downloaded from: https://malicious-site.example.com/malware.exe",
+      "severity": "MEDIUM",
+      "evidence": [],
+      "timestamp": "2025-12-06T02:48:19.507185Z"
+    }
+  ],
+  "evidence_list": [],
+  "timeline": [
+    {
+      "timestamp": "2024-11-15T10:30:00Z",
+      "event_type": "File Created",
+      "description": "Suspicious file created: msedge.exe",
+      "file_path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "technique_id": "T1566.001",
+      "source": "File System Monitor"
+    },
+    {
+      "timestamp": "2024-11-15T10:31:00Z",
+      "event_type": "Registry Modified",
+      "description": "Persistence mechanism added via Registry Run Key",
+      "registry_path": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run",
+      "technique_id": "T1547.001",
+      "source": "Registry Monitor"
+    }
+  ],
+  "iocs": [
+    {
+      "type": "YARA Rule",
+      "value": "Ransomware_Generic",
+      "confidence": "HIGH"
+    },
+    {
+      "type": "Suspicious Import",
+      "value": "CreateRemoteThread",
+      "confidence": "MEDIUM"
+    },
+    {
+      "type": "Suspicious Import",
+      "value": "VirtualAllocEx",
+      "confidence": "MEDIUM"
+    },
+    {
+      "type": "Suspicious Import",
+      "value": "WriteProcessMemory",
+      "confidence": "MEDIUM"
+    },
+    {
+      "type": "URL",
+      "value": "https://google.com/",
+      "confidence": "MEDIUM"
+    },
+    {
+      "type": "URL",
+      "value": "https://malicious-site.example.com/malware.exe",
+      "confidence": "HIGH"
+    }
+  ],
+  "mitre_techniques": [
+    {
+      "id": "T1486",
+      "name": "Data Encrypted for Impact",
+      "tactic": "Impact"
+    },
+    {
+      "id": "T1566.001",
+      "name": "Spearphishing Attachment",
+      "tactic": "Initial Access"
+    },
+    {
+      "id": "T1547.001",
+      "name": "Registry Run Keys",
+      "tactic": "Persistence"
+    },
+    {
+      "id": "T1562.001",
+      "name": "Disable Security Tools",
+      "tactic": "Defense Evasion"
+    }
+  ],
+  "zora_predictions": [
+    {
+      "technique_id": "T1490",
+      "technique_name": "Inhibit System Recovery",
+      "probability": 0.95,
+      "reasoning": "Frequently follows 4 observed techniques; Observed in 257.85 real-world attacks"
+    },
+    {
+      "technique_id": "T1489",
+      "technique_name": "Service Stop",
+      "probability": 0.8800435414350635,
+      "reasoning": "Frequently follows 4 observed techniques; Observed in 156.4 real-world attacks"
+    },
+    {
+      "technique_id": "T1027",
+      "technique_name": "Obfuscated Files or Information",
+      "probability": 0.4951382956470907,
+      "reasoning": "Frequently follows 4 observed techniques; Observed in 2002.5 real-world attacks"
+    },
+    {
+      "technique_id": "T1082",
+      "technique_name": "System Information Discovery",
+      "probability": 0.48062345640529297,
+      "reasoning": "Frequently follows 4 observed techniques; Observed in 1363.2 real-world attacks"
+    },
+    {
+      "technique_id": "T1105",
+      "technique_name": "Ingress Tool Transfer",
+      "probability": 0.47795384027433935,
+      "reasoning": "Frequently follows 4 observed techniques; Observed in 1406.4 real-world attacks"
+    },
+    {
+      "technique_id": "T1140",
+      "technique_name": "Deobfuscate/Decode Files or Information",
+      "probability": 0.44042504747342714,
+      "reasoning": "Frequently follows 4 observed techniques; Observed in 1432.5500000000002 real-world attacks"
+    },
+    {
+      "technique_id": "T1083",
+      "technique_name": "File and Directory Discovery",
+      "probability": 0.43963637678274303,
+      "reasoning": "Frequently follows 4 observed techniques; Observed in 1024.5 real-world attacks"
+    },
+    {
+      "technique_id": "T1059.003",
+      "technique_name": "Windows Command Shell",
+      "probability": 0.42449911947983393,
+      "reasoning": "Frequently follows 4 observed techniques; Observed in 814.1500000000001 real-world attacks"
+    },
+    {
+      "technique_id": "T1204.002",
+      "technique_name": "Malicious File",
+      "probability": 0.41572811114896796,
+      "reasoning": "Frequently follows 4 observed techniques; Observed in 751.15 real-world attacks"
+    },
+    {
+      "technique_id": "T1057",
+      "technique_name": "T1057",
+      "probability": 0.4087977737303137,
+      "reasoning": "Frequently follows 4 observed techniques; Observed in 894.7 real-world attacks"
+    },
+    {
+      "technique_id": "T1071.001",
+      "technique_name": "Web Protocols",
+      "probability": 0.40238069773019053,
+      "reasoning": "Frequently follows 4 observed techniques; Observed in 824.5 real-world attacks"
+    },
+    {
+      "technique_id": "T1059.001",
+      "technique_name": "PowerShell",
+      "probability": 0.3992384592935257,
+      "reasoning": "Frequently follows 4 observed techniques; Observed in 733.95 real-world attacks"
+    },
+    {
+      "technique_id": "T1059",
+      "technique_name": "Command and Scripting Interpreter",
+      "probability": 0.38399427014060783,
+      "reasoning": "Frequently follows 4 observed techniques; Observed in 1312.2 real-world attacks"
+    },
+    {
+      "technique_id": "T1055",
+      "technique_name": "Process Injection",
+      "probability": 0.3741433343704415,
+      "reasoning": "Frequently follows 4 observed techniques; Observed in 943.6 real-world attacks"
+    },
+    {
+      "technique_id": "T1112",
+      "technique_name": "T1112",
+      "probability": 0.37348064202861236,
+      "reasoning": "Frequently follows 4 observed techniques; Observed in 593.0 real-world attacks"
+    },
+    {
+      "technique_id": "T1016",
+      "technique_name": "T1016",
+      "probability": 0.3727457901196479,
+      "reasoning": "Frequently follows 4 observed techniques; Observed in 652.1 real-world attacks"
+    },
+    {
+      "technique_id": "T1070.004",
+      "technique_name": "File Deletion",
+      "probability": 0.3645130074967271,
+      "reasoning": "Frequently follows 4 observed techniques; Observed in 551.7 real-world attacks"
+    },
+    {
+      "technique_id": "T1041",
+      "technique_name": "Exfiltration Over C2 Channel",
+      "probability": 0.361406799706702,
+      "reasoning": "Frequently follows 4 observed techniques; Observed in 759.1 real-world attacks"
+    },
+    {
+      "technique_id": "T1033",
+      "technique_name": "System Owner/User Discovery",
+      "probability": 0.36063414398649446,
+      "reasoning": "Frequently follows 4 observed techniques; Observed in 604.4 real-world attacks"
+    },
+    {
+      "technique_id": "T1106",
+      "technique_name": "Native API",
+      "probability": 0.35973568769186426,
+      "reasoning": "Frequently follows 4 observed techniques; Observed in 700.85 real-world attacks"
+    }
+  ],
+  "threat_actors": [
+    {
+      "actor_name": "TA505",
+      "confidence": 0.29,
+      "match_percentage": 25.0,
+      "technique_count": 0
+    },
+    {
+      "actor_name": "Muddy Water",
+      "confidence": 0.24318181818181817,
+      "match_percentage": 75.0,
+      "technique_count": 0
+    },
+    {
+      "actor_name": "Kimsuky",
+      "confidence": 0.21999999999999997,
+      "match_percentage": 25.0,
+      "technique_count": 0
+    },
+    {
+      "actor_name": "HAFNIUM",
+      "confidence": 0.15,
+      "match_percentage": 25.0,
+      "technique_count": 0
+    },
+    {
+      "actor_name": "MuddyWater",
+      "confidence": 0.13666666666666666,
+      "match_percentage": 25.0,
+      "technique_count": 0
+    },
+    {
+      "actor_name": "Earth Vetala",
+      "confidence": 0.13666666666666666,
+      "match_percentage": 25.0,
+      "technique_count": 0
+    },
+    {
+      "actor_name": "Static Kitten",
+      "confidence": 0.13666666666666666,
+      "match_percentage": 25.0,
+      "technique_count": 0
+    },
+    {
+      "actor_name": "Cobalt Group",
+      "confidence": 0.1244343891402715,
+      "match_percentage": 25.0,
+      "technique_count": 0
+    },
+    {
+      "actor_name": "Cobalt Gang",
+      "confidence": 0.1244343891402715,
+      "match_percentage": 25.0,
+      "technique_count": 0
+    },
+    {
+      "actor_name": "Windshift",
+      "confidence": 0.1244343891402715,
+      "match_percentage": 25.0,
+      "technique_count": 0
+    }
+  ],
+  "attack_timeline": [
+    {
+      "time_from_start_minutes": 18.2,
+      "time_from_start_hours": 0.3,
+      "technique_id": "T1027",
+      "name": "Obfuscated Files or Information",
+      "probability": 0.95,
+      "phase": "defense-evasion",
+      "reasoning": "Commonly used by TA505 (0.45 observations)",
+      "is_actor_specific": true
+    }
+  ],
+  "recommendations": [
+    {
+      "priority": "CRITICAL",
+      "title": "Prepare for Inhibit System Recovery",
+      "description": "AI predicts Inhibit System Recovery with 95% probability. Frequently follows 4 observed techniques; Observed in 257.85 real-world attacks",
+      "technique_prevented": "T1490"
+    },
+    {
+      "priority": "CRITICAL",
+      "title": "Prepare for Service Stop",
+      "description": "AI predicts Service Stop with 88% probability. Frequently follows 4 observed techniques; Observed in 156.4 real-world attacks",
+      "technique_prevented": "T1489"
+    },
+    {
+      "priority": "MEDIUM",
+      "title": "Prepare for Obfuscated Files or Information",
+      "description": "AI predicts Obfuscated Files or Information with 49% probability. Frequently follows 4 observed techniques; Observed in 2002.5 real-world attacks",
+      "technique_prevented": "T1027"
+    },
+    {
+      "priority": "MEDIUM",
+      "title": "Prepare for System Information Discovery",
+      "description": "AI predicts System Information Discovery with 48% probability. Frequently follows 4 observed techniques; Observed in 1363.2 real-world attacks",
+      "technique_prevented": "T1082"
+    },
+    {
+      "priority": "MEDIUM",
+      "title": "Prepare for Ingress Tool Transfer",
+      "description": "AI predicts Ingress Tool Transfer with 47% probability. Frequently follows 4 observed techniques; Observed in 1406.4 real-world attacks",
+      "technique_prevented": "T1105"
+    },
+    {
+      "priority": "MEDIUM",
+      "title": "Prepare for Deobfuscate/Decode Files or Information",
+      "description": "AI predicts Deobfuscate/Decode Files or Information with 44% probability. Frequently follows 4 observed techniques; Observed in 1432.5500000000002 real-world attacks",
+      "technique_prevented": "T1140"
+    },
+    {
+      "priority": "MEDIUM",
+      "title": "Prepare for File and Directory Discovery",
+      "description": "AI predicts File and Directory Discovery with 43% probability. Frequently follows 4 observed techniques; Observed in 1024.5 real-world attacks",
+      "technique_prevented": "T1083"
+    },
+    {
+      "priority": "MEDIUM",
+      "title": "Prepare for Windows Command Shell",
+      "description": "AI predicts Windows Command Shell with 42% probability. Frequently follows 4 observed techniques; Observed in 814.1500000000001 real-world attacks",
+      "technique_prevented": "T1059.003"
+    },
+    {
+      "priority": "MEDIUM",
+      "title": "Prepare for Malicious File",
+      "description": "AI predicts Malicious File with 41% probability. Frequently follows 4 observed techniques; Observed in 751.15 real-world attacks",
+      "technique_prevented": "T1204.002"
+    },
+    {
+      "priority": "MEDIUM",
+      "title": "Prepare for T1057",
+      "description": "AI predicts T1057 with 40% probability. Frequently follows 4 observed techniques; Observed in 894.7 real-world attacks",
+      "technique_prevented": "T1057"
+    },
+    {
+      "priority": "MEDIUM",
+      "title": "Prepare for Web Protocols",
+      "description": "AI predicts Web Protocols with 40% probability. Frequently follows 4 observed techniques; Observed in 824.5 real-world attacks",
+      "technique_prevented": "T1071.001"
+    },
+    {
+      "priority": "MEDIUM",
+      "title": "Prepare for PowerShell",
+      "description": "AI predicts PowerShell with 39% probability. Frequently follows 4 observed techniques; Observed in 733.95 real-world attacks",
+      "technique_prevented": "T1059.001"
+    },
+    {
+      "priority": "MEDIUM",
+      "title": "Prepare for Command and Scripting Interpreter",
+      "description": "AI predicts Command and Scripting Interpreter with 38% probability. Frequently follows 4 observed techniques; Observed in 1312.2 real-world attacks",
+      "technique_prevented": "T1059"
+    },
+    {
+      "priority": "MEDIUM",
+      "title": "Prepare for Process Injection",
+      "description": "AI predicts Process Injection with 37% probability. Frequently follows 4 observed techniques; Observed in 943.6 real-world attacks",
+      "technique_prevented": "T1055"
+    },
+    {
+      "priority": "MEDIUM",
+      "title": "Prepare for T1112",
+      "description": "AI predicts T1112 with 37% probability. Frequently follows 4 observed techniques; Observed in 593.0 real-world attacks",
+      "technique_prevented": "T1112"
+    },
+    {
+      "priority": "MEDIUM",
+      "title": "Prepare for T1016",
+      "description": "AI predicts T1016 with 37% probability. Frequently follows 4 observed techniques; Observed in 652.1 real-world attacks",
+      "technique_prevented": "T1016"
+    },
+    {
+      "priority": "MEDIUM",
+      "title": "Prepare for File Deletion",
+      "description": "AI predicts File Deletion with 36% probability. Frequently follows 4 observed techniques; Observed in 551.7 real-world attacks",
+      "technique_prevented": "T1070.004"
+    },
+    {
+      "priority": "MEDIUM",
+      "title": "Prepare for Exfiltration Over C2 Channel",
+      "description": "AI predicts Exfiltration Over C2 Channel with 36% probability. Frequently follows 4 observed techniques; Observed in 759.1 real-world attacks",
+      "technique_prevented": "T1041"
+    },
+    {
+      "priority": "MEDIUM",
+      "title": "Prepare for System Owner/User Discovery",
+      "description": "AI predicts System Owner/User Discovery with 36% probability. Frequently follows 4 observed techniques; Observed in 604.4 real-world attacks",
+      "technique_prevented": "T1033"
+    },
+    {
+      "priority": "MEDIUM",
+      "title": "Prepare for Native API",
+      "description": "AI predicts Native API with 35% probability. Frequently follows 4 observed techniques; Observed in 700.85 real-world attacks",
+      "technique_prevented": "T1106"
+    }
+  ]
+}

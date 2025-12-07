@@ -1,0 +1,114 @@
+# Phase 2: Metadata Extraction - Python Dependencies
+
+# PE File Analysis
+pefile>=2023.2.7
+peframe>=6.0.3
+
+# File Type Detection
+python-magic>=0.4.27
+filetype>=1.2.0
+
+# Image Metadata (EXIF)
+Pillow>=10.1.0
+piexif>=1.1.3
+
+# PDF Analysis
+PyPDF2>=3.0.1
+pdfminer.six>=20221105
+PyMuPDF>=1.23.8
+
+# Office Document Analysis
+python-docx>=1.1.0
+python-pptx>=0.6.23
+openpyxl>=3.1.2
+oletools>=0.60.1
+
+# Browser Forensics
+browser-history>=0.3.2
+
+# Hash Calculation
+hashlib>=3.4.3
+
+# Database Support
+sqlalchemy>=2.0.0
+sqlite3>=3.43.0
+
+# CSV/Excel Output
+pandas>=2.0.0
+openpyxl>=3.1.2
+xlsxwriter>=3.1.9
+
+# JSON Processing
+jsonschema>=4.19.0
+ujson>=5.8.0
+
+# XML Processing
+lxml>=4.9.3
+xmltodict>=0.13.0
+
+# Network Log Analysis
+python-logstash>=0.4.8
+
+# Elasticsearch Integration (for ELK Stack)
+elasticsearch>=8.11.0
+
+# Logstash
+python-logstash-async>=2.5.0
+
+# Fluentd
+fluent-logger>=0.10.0
+
+# Configuration
+pyyaml>=6.0.1
+python-dotenv>=1.0.0
+configparser>=6.0.0
+
+# Command Line Interface
+click>=8.1.7
+rich>=13.7.0
+argparse>=1.4.0
+
+# Date/Time Handling
+python-dateutil>=2.8.2
+pytz>=2023.3
+
+# String Analysis
+chardet>=5.2.0
+regex>=2023.10.3
+
+# NTFS Alternate Data Streams
+pyads>=0.1.0
+
+# Registry Analysis (Windows)
+python-registry>=1.3.1
+
+# Compression Support
+py7zr>=0.20.8
+rarfile>=4.1
+
+# Archive Analysis
+patool>=2.0.0
+
+# Utilities
+tqdm>=4.66.1
+colorama>=0.4.6
+prettytable>=3.9.0
+
+# Cryptography
+cryptography>=41.0.0
+
+# Web Scraping (for log sources)
+beautifulsoup4>=4.12.2
+requests>=2.31.0
+
+# API Integration
+flask>=3.0.0
+fastapi>=0.104.1
+
+# Visualization
+matplotlib>=3.8.2
+seaborn>=0.13.0
+
+# Report Generation
+jinja2>=3.1.2
+weasyprint>=60.1

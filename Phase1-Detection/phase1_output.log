@@ -1,0 +1,51 @@
+2025-11-15 00:40:13,416 - WARNING - Failed to load config: [Errno 2] No such file or directory: '../config.json'
+2025-11-15 00:40:13,416 - INFO - ================================================================================
+2025-11-15 00:40:13,416 - INFO - Starting integrated scan: c:\Users\pulak\Desktop\Cyber\test_samples\test_malware.py
+2025-11-15 00:40:13,416 - INFO - ================================================================================
+2025-11-15 00:40:13,417 - INFO - Calculated hashes for test_malware.py
+2025-11-15 00:40:13,417 - INFO - Running YARA scan...
+2025-11-15 00:40:13,486 - INFO - YARA scan completed: 0 matches found
+2025-11-15 00:40:13,487 - INFO - Running PE analysis...
+2025-11-15 00:40:13,495 - INFO - Checking VirusTotal...
+2025-11-15 00:40:13,496 - INFO - ================================================================================
+2025-11-15 00:40:13,496 - INFO - Scan complete: CLEAN
+2025-11-15 00:40:13,496 - INFO - Risk Level: LOW
+2025-11-15 00:40:13,496 - INFO - ================================================================================
+{
+  "file_path": "C:\\Users\\pulak\\Desktop\\Cyber\\test_samples\\test_malware.py",
+  "file_name": "test_malware.py",
+  "file_size": 5833,
+  "scan_timestamp": "2025-11-15T00:40:13.417257",
+  "hashes": {
+    "md5": "ae5a08b8a644bed8cc133f59604ea81f",
+    "sha1": "671ca0aba3f7735e0db5a599d2dfcad93aabb236",
+    "sha256": "75cf280e02e86dfa211af6a7b967368ffba8d3e46537e00a7d713e46c38e0fd8"
+  },
+  "scanners": {
+    "yara_advanced": {
+      "scanner": "yara_advanced",
+      "status": "completed",
+      "matches": [],
+      "malware_detected": false,
+      "categories_matched": [],
+      "total_rules_checked": 365
+    },
+    "pe_advanced": {
+      "scanner": "pefile_advanced",
+      "status": "not_pe_file",
+      "is_pe": false,
+      "suspicious_score": 0,
+      "threats": []
+    },
+    "virustotal": {
+      "scanner": "virustotal",
+      "status": "no_api_key",
+      "malicious": 0,
+      "total": 0,
+      "message": "Configure VirusTotal API key in config.json"
+    }
+  },
+  "malware_detected": false,
+  "threat_indicators": [],
+  "risk_level": "low"
+}

@@ -1,0 +1,122 @@
+{
+  "metadata": {},
+  "case_info": {
+    "case_number": "CASE-2024-001",
+    "case_name": "Ransomware Investigation",
+    "examiner": "ZIWIZ Analyst",
+    "organization": "ZIWIZ Forensics Lab",
+    "description": "Unified forensic analysis report combining Detection, Metadata, Path Reconstruction, and Reporting phases",
+    "report_date": "2025-11-14 19:02:47 UTC"
+  },
+  "executive_summary": {
+    "summary": "Comprehensive forensic analysis detected 6 indicators of compromise across 0 timeline events. Analysis identified 2 MITRE ATT&CK techniques. Threat level assessed as HIGH.",
+    "key_findings": [
+      "1 YARA rule matches detected (malware indicators)",
+      "Malware is packed/obfuscated",
+      "File downloaded from external URL"
+    ],
+    "threat_level": "HIGH",
+    "incident_type": "Ransomware"
+  },
+  "technical_findings": [
+    {
+      "category": "Malware Detection",
+      "title": "YARA Rule Match: Ransomware_Generic",
+      "description": "Generic ransomware indicators detected",
+      "severity": "HIGH",
+      "evidence": [],
+      "timestamp": "2025-11-14T19:02:47.382831Z"
+    },
+    {
+      "category": "Static Analysis",
+      "title": "Packed Executable Detected",
+      "description": "PE file appears to be packed or obfuscated",
+      "severity": "HIGH",
+      "evidence": [],
+      "timestamp": "2025-11-14T19:02:47.382839Z"
+    },
+    {
+      "category": "File Provenance",
+      "title": "File Downloaded from External URL",
+      "description": "File was downloaded from: https://malicious-site.example.com/malware.exe",
+      "severity": "MEDIUM",
+      "evidence": [],
+      "timestamp": "2025-11-14T19:02:47.382843Z"
+    }
+  ],
+  "evidence_list": [],
+  "timeline": [],
+  "iocs": [
+    {
+      "type": "YARA Rule",
+      "value": "Ransomware_Generic",
+      "description": "YARA match: Generic ransomware indicators detected",
+      "confidence": "HIGH"
+    },
+    {
+      "type": "Suspicious Import",
+      "value": "CreateRemoteThread",
+      "description": "Suspicious PE import function",
+      "confidence": "MEDIUM"
+    },
+    {
+      "type": "Suspicious Import",
+      "value": "VirtualAllocEx",
+      "description": "Suspicious PE import function",
+      "confidence": "MEDIUM"
+    },
+    {
+      "type": "Suspicious Import",
+      "value": "WriteProcessMemory",
+      "description": "Suspicious PE import function",
+      "confidence": "MEDIUM"
+    },
+    {
+      "type": "URL",
+      "value": "https://google.com/",
+      "description": "File download referrer URL",
+      "confidence": "MEDIUM"
+    },
+    {
+      "type": "URL",
+      "value": "https://malicious-site.example.com/malware.exe",
+      "description": "File download host URL",
+      "confidence": "HIGH"
+    }
+  ],
+  "mitre_techniques": [
+    {
+      "id": "T1486",
+      "name": "Data Encrypted for Impact",
+      "tactic": "Impact",
+      "description": "Ransomware detected"
+    },
+    {
+      "id": "T1566.001",
+      "name": "Spearphishing Attachment",
+      "tactic": "Initial Access",
+      "description": "File downloaded from web (potential phishing)"
+    }
+  ],
+  "recommendations": [
+    {
+      "category": "Incident Response",
+      "title": "Isolate Affected Systems",
+      "description": "Immediately isolate affected systems from network to prevent lateral movement",
+      "priority": "CRITICAL"
+    },
+    {
+      "category": "Security Controls",
+      "title": "Implement Web Filtering",
+      "description": "Deploy web content filtering to block malicious download sites",
+      "priority": "HIGH"
+    },
+    {
+      "category": "Detection",
+      "title": "Update Detection Rules",
+      "description": "Update IDS/IPS rules to detect 2 MITRE techniques identified",
+      "priority": "HIGH"
+    }
+  ],
+  "appendix": []
+}

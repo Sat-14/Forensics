@@ -1,0 +1,242 @@
+[
+  [
+    {
+      "EventID": 1,
+      "ProcessId": 5000,
+      "ParentProcessId": 1000,
+      "Image": "C:\\Users\\Public\\suspicious.exe",
+      "CommandLine": "suspicious.exe --malicious-flag",
+      "User": "CORP\\user",
+      "TimeCreated": "2025-11-10T21:48:53.293977Z"
+    }
+  ],
+  [
+    {
+      "EventID": 1,
+      "ProcessId": 5001,
+      "ParentProcessId": 1000,
+      "Image": "C:\\Users\\Public\\suspicious.exe",
+      "CommandLine": "suspicious.exe --malicious-flag",
+      "User": "CORP\\user",
+      "TimeCreated": "2025-11-05T21:48:53.293977Z"
+    }
+  ],
+  [
+    {
+      "EventID": 1,
+      "ProcessId": 5002,
+      "ParentProcessId": 1000,
+      "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+      "CommandLine": "powershell.exe -ExecutionPolicy Bypass -WindowStyle Hidden -enc JABzAD0ATgBlAHcALQBPAGIAagBlAGMAdAAgAEkATwAuAE0A",
+      "User": "CORP\\user",
+      "TimeCreated": "2025-11-06T21:48:53.293977Z"
+    },
+    {
+      "EventID": 3,
+      "ProcessId": 5002,
+      "DestinationIp": "185.220.101.45",
+      "DestinationPort": 8080,
+      "Protocol": "tcp",
+      "TimeCreated": "2025-11-06T21:48:55.293977Z"
+    }
+  ],
+  [
+    {
+      "EventID": 10,
+      "SourceProcessId": 5003,
+      "TargetProcessId": 600,
+      "TargetImage": "C:\\Windows\\System32\\lsass.exe",
+      "GrantedAccess": "0x1010",
+      "TimeCreated": "2025-11-09T21:48:53.293977Z"
+    }
+  ],
+  [
+    {
+      "EventID": 1,
+      "ProcessId": 5004,
+      "ParentProcessId": 1000,
+      "Image": "C:\\Users\\Public\\suspicious.exe",
+      "CommandLine": "suspicious.exe --malicious-flag",
+      "User": "CORP\\user",
+      "TimeCreated": "2025-10-22T21:48:53.293977Z"
+    }
+  ],
+  [
+    {
+      "EventID": 1,
+      "ProcessId": 5005,
+      "ParentProcessId": 1000,
+      "Image": "C:\\Users\\Public\\suspicious.exe",
+      "CommandLine": "suspicious.exe --malicious-flag",
+      "User": "CORP\\user",
+      "TimeCreated": "2025-11-03T21:48:53.293977Z"
+    }
+  ],
+  [
+    {
+      "EventID": 1,
+      "ProcessId": 5006,
+      "ParentProcessId": 500,
+      "Image": "C:\\Windows\\System32\\wbem\\wmiprvse.exe",
+      "CommandLine": "wmiprvse.exe",
+      "User": "NT AUTHORITY\\SYSTEM",
+      "TimeCreated": "2025-11-15T21:48:53.293977Z"
+    },
+    {
+      "EventID": 3,
+      "ProcessId": 5006,
+      "DestinationIp": "10.0.0.50",
+      "DestinationPort": 445,
+      "Protocol": "tcp",
+      "TimeCreated": "2025-11-15T21:48:54.293977Z"
+    }
+  ],
+  [
+    {
+      "EventID": 1,
+      "ProcessId": 5007,
+      "ParentProcessId": 1000,
+      "Image": "C:\\Users\\Public\\suspicious.exe",
+      "CommandLine": "suspicious.exe --malicious-flag",
+      "User": "CORP\\user",
+      "TimeCreated": "2025-10-31T21:48:53.293977Z"
+    }
+  ],
+  [
+    {
+      "EventID": 1,
+      "ProcessId": 5008,
+      "ParentProcessId": 1000,
+      "Image": "C:\\Users\\Public\\suspicious.exe",
+      "CommandLine": "suspicious.exe --malicious-flag",
+      "User": "CORP\\user",
+      "TimeCreated": "2025-11-10T21:48:53.293977Z"
+    }
+  ],
+  [
+    {
+      "EventID": 1,
+      "ProcessId": 5009,
+      "ParentProcessId": 1000,
+      "Image": "C:\\Users\\Public\\suspicious.exe",
+      "CommandLine": "suspicious.exe --malicious-flag",
+      "User": "CORP\\user",
+      "TimeCreated": "2025-11-07T21:48:53.293977Z"
+    }
+  ],
+  [
+    {
+      "EventID": 1,
+      "ProcessId": 5010,
+      "ParentProcessId": 1000,
+      "Image": "C:\\Users\\Public\\suspicious.exe",
+      "CommandLine": "suspicious.exe --malicious-flag",
+      "User": "CORP\\user",
+      "TimeCreated": "2025-10-22T21:48:53.293977Z"
+    }
+  ],
+  [
+    {
+      "EventID": 13,
+      "ProcessId": 5011,
+      "TargetObject": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\SecurityUpdate",
+      "Details": "C:\\Users\\Public\\malware.exe",
+      "TimeCreated": "2025-11-06T21:48:53.293977Z"
+    }
+  ],
+  [
+    {
+      "EventID": 1,
+      "ProcessId": 5012,
+      "ParentProcessId": 1000,
+      "Image": "C:\\Users\\Public\\suspicious.exe",
+      "CommandLine": "suspicious.exe --malicious-flag",
+      "User": "CORP\\user",
+      "TimeCreated": "2025-11-18T21:48:53.293977Z"
+    }
+  ],
+  [
+    {
+      "EventID": 1,
+      "ProcessId": 5013,
+      "ParentProcessId": 1000,
+      "Image": "C:\\Users\\Public\\suspicious.exe",
+      "CommandLine": "suspicious.exe --malicious-flag",
+      "User": "CORP\\user",
+      "TimeCreated": "2025-11-07T21:48:53.293977Z"
+    }
+  ],
+  [
+    {
+      "EventID": 1,
+      "ProcessId": 5014,
+      "ParentProcessId": 1000,
+      "Image": "C:\\Users\\Public\\suspicious.exe",
+      "CommandLine": "suspicious.exe --malicious-flag",
+      "User": "CORP\\user",
+      "TimeCreated": "2025-11-06T21:48:53.293977Z"
+    }
+  ],
+  [
+    {
+      "EventID": 1,
+      "ProcessId": 5015,
+      "ParentProcessId": 1000,
+      "Image": "C:\\Users\\Public\\suspicious.exe",
+      "CommandLine": "suspicious.exe --malicious-flag",
+      "User": "CORP\\user",
+      "TimeCreated": "2025-10-22T21:48:53.293977Z"
+    }
+  ],
+  [
+    {
+      "EventID": 1,
+      "ProcessId": 5016,
+      "ParentProcessId": 1000,
+      "Image": "C:\\Users\\Public\\suspicious.exe",
+      "CommandLine": "suspicious.exe --malicious-flag",
+      "User": "CORP\\user",
+      "TimeCreated": "2025-10-31T21:48:53.293977Z"
+    }
+  ],
+  [
+    {
+      "EventID": 1,
+      "ProcessId": 5017,
+      "ParentProcessId": 1000,
+      "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+      "CommandLine": "powershell.exe -ExecutionPolicy Bypass -WindowStyle Hidden -enc JABzAD0ATgBlAHcALQBPAGIAagBlAGMAdAAgAEkATwAuAE0A",
+      "User": "CORP\\user",
+      "TimeCreated": "2025-11-06T21:48:53.293977Z"
+    },
+    {
+      "EventID": 3,
+      "ProcessId": 5017,
+      "DestinationIp": "185.220.101.45",
+      "DestinationPort": 8080,
+      "Protocol": "tcp",
+      "TimeCreated": "2025-11-06T21:48:55.293977Z"
+    }
+  ],
+  [
+    {
+      "EventID": 10,
+      "SourceProcessId": 5018,
+      "TargetProcessId": 600,
+      "TargetImage": "C:\\Windows\\System32\\lsass.exe",
+      "GrantedAccess": "0x1010",
+      "TimeCreated": "2025-11-13T21:48:53.293977Z"
+    }
+  ],
+  [
+    {
+      "EventID": 1,
+      "ProcessId": 5019,
+      "ParentProcessId": 1000,
+      "Image": "C:\\Users\\Public\\suspicious.exe",
+      "CommandLine": "suspicious.exe --malicious-flag",
+      "User": "CORP\\user",
+      "TimeCreated": "2025-10-31T21:48:53.293977Z"
+    }
+  ]
+]

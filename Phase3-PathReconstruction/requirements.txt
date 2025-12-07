@@ -1,0 +1,48 @@
+# Phase 3: Path Reconstruction - Python Dependencies
+# ==================================================
+
+# Core forensic libraries
+pytsk3>=20250522                # The Sleuth Kit Python bindings for file system analysis
+pytz>=2024.1                    # Timezone handling for timestamp correlation
+
+# MFT and NTFS analysis
+analyzeMFT>=3.0.6.7            # MFT parsing and analysis
+
+# Timeline analysis and processing
+plaso>=20250522                 # log2timeline - comprehensive timeline creation
+dfvfs>=20250522                 # Digital Forensics Virtual File System
+dfdatetime>=20250522            # Digital Forensics date and time
+dfwinreg>=20250522              # Digital Forensics Windows Registry
+
+# Data processing and analysis
+pandas>=2.0.0                   # Data manipulation and analysis
+numpy>=1.24.0                   # Numerical computing
+
+# Output and reporting
+openpyxl>=3.1.0                # Excel file generation
+xlsxwriter>=3.1.0              # Excel writing with formatting
+jinja2>=3.1.0                   # Template engine for reports
+
+# Hashing and integrity
+hashlib-additional>=1.0.0       # Additional hash algorithms
+
+# Windows-specific forensics
+pywin32>=306; platform_system=="Windows"  # Windows API access
+wmi>=1.5.1; platform_system=="Windows"    # Windows Management Instrumentation
+
+# Database support
+sqlite3; python_version>='3.0' # Built-in SQLite support
+
+# Network and web
+requests>=2.31.0                # HTTP library
+urllib3>=2.0.0                  # URL handling
+
+# Utilities
+python-dateutil>=2.8.0          # Date parsing
+tqdm>=4.66.0                    # Progress bars
+colorama>=0.4.6                 # Colored terminal output
+tabulate>=0.9.0                 # Pretty table printing
+
+# JSON and serialization
+jsonschema>=4.20.0              # JSON schema validation
+pyyaml>=6.0                     # YAML parsing
