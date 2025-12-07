@@ -6,9 +6,12 @@ Phase 1 implements comprehensive malware detection using multiple open-source to
 
 **Integration**: Phase 1 seamlessly integrates with [Phase 2 (Metadata Extraction)](../Phase2-Metadata) for comprehensive forensic analysis. See [Phase 1+2 Integration Guide](#integration-with-phase-2) below.
 
+**Config path note**: All scanners expect `config.json` in this folder. When running from `Phase1-Detection`, pass `--config config.json` (the scripts default to `../config.json`).
+
 ## Key Features
 
 - **Multi-Engine Detection**: YARA rules + PE analysis + VirusTotal integration
+- **Cloud Sandbox (optional)**: Hybrid Analysis support in the enhanced detector
 - **1000+ YARA Rules**: Comprehensive malware signature database from Yara-Rules repository
 - **Advanced PE Analysis**: Import analysis, entropy calculation, security feature detection
 - **Suspicious Scoring**: 0-100 risk score based on multiple indicators
@@ -17,8 +20,7 @@ Phase 1 implements comprehensive malware detection using multiple open-source to
   - High entropy sections (packed/encrypted malware)
   - Missing security features (ASLR, DEP, SEH)
   - Known malware patterns (via YARA)
-- **Audit Trail**: Tamper-proof cryptographic audit logs
-- **Automated Quarantine**: Suspicious files automatically isolated
+- **Audit/Quarantine Hooks**: Configuration fields exist; requires your logging/quarantine implementation to be wired in
 
 ## Installation
 
@@ -79,16 +81,26 @@ To enable VirusTotal cloud scanning:
 
 **Note**: Free tier allows 4 requests/minute
 
+### Step 4: Configure Hybrid Analysis (Optional, uploads samples)
+
+1. Set `hybrid_analysis.enabled` to `true` in `config.json`.
+2. Replace the placeholder `api_key` with your own key.
+3. Be aware this service receives the full file you scan; use only when approved and on non-sensitive samples.
+
 ## Directory Structure
 
 ```
 Phase1-Detection/
 ├── scripts/
-│   ├── integrated_detector.py      # Main detection engine
-│   ├── setup_phase1_tools.py       # Tool installation script
-│   ├── malware_detector.py         # Legacy multi-engine scanner
-│   ├── create_test_samples.py      # Test file generator
-│   └── run_full_pipeline_test.py   # Automated testing
+│   ├── integrated_detector.py          # Core YARA + PE + VT scanner
+│   ├── enhanced_detector.py            # Multi-format scanner with scoring and Hybrid Analysis
+│   ├── hybrid_analysis_client.py       # Hybrid Analysis API helper
+│   ├── hybrid_scanner.py               # Hybrid Analysis pipeline runner
+│   ├── statistical_features.py         # Research: byte-level feature extractor
+│   ├── android_doc2vec.py              # Research: APK Doc2Vec helper
+│   ├── setup_phase1_tools.py           # Tool installation script
+│   ├── run_full_pipeline_test.py       # Automated testing harness
+│   └── test_enhanced_detector.py       # Tests for enhanced detector
 ├── yara-rules/
 │   └── yara-rules-repo/            # 1000+ YARA rules by category
 │       ├── malware/                # Malware signatures
@@ -97,8 +109,10 @@ Phase1-Detection/
 │       ├── packers/                # Packer detection
 │       └── webshells/              # Web shell patterns
 ├── downloads/                      # ML detection models
-├── quarantine/                     # Quarantined malicious files
-├── audit-logs/                     # Tamper-proof audit trail
+├── models/                         # Local research/ML models (if downloaded)
+├── quarantine/                     # Quarantine staging (if you enable it)
+├── audit-logs/                     # Audit log storage (if you enable it)
+├── detection_scoring_config.json   # Scoring weights for enhanced detector
 ├── config.json                     # Configuration file
 ├── requirements.txt                # Python dependencies
 └── README.md                       # This file
@@ -112,7 +126,7 @@ Scan a single file with text output:
 
 ```bash
 cd Phase1-Detection
-python scripts/integrated_detector.py --file path/to/suspicious_file.exe
+python scripts/integrated_detector.py --file path/to/suspicious_file.exe --config config.json
 ```
 
 **Example output**:
@@ -146,7 +160,7 @@ PE Analysis:
 Get machine-readable JSON results:
 
 ```bash
-python scripts/integrated_detector.py --file malware.exe --format json
+python scripts/integrated_detector.py --file malware.exe --format json --config config.json
 ```
 
 **Example JSON**:
@@ -183,6 +197,16 @@ python scripts/integrated_detector.py --file malware.exe --format json
 }
 ```
 
+### Enhanced Detector (Multi-Format)
+
+Use the enhanced scanner for archives/APKs/Office/PDFs and the confidence-based scoring pipeline:
+
+```bash
+python scripts/enhanced_detector.py --file path/to/sample --format json --config config.json
+```
+
+This path also supports Hybrid Analysis (if enabled) and uses `detection_scoring_config.json` for weights.
+
 ### Batch Scanning
 
 Scan entire directory:
@@ -213,33 +237,30 @@ done
 ```json
 {
   "phase1_config": {
-    "clamav": {
-      "enabled": true,
-      "database_path": "/usr/local/share/clamav",
-      "scan_timeout": 300
+    "paths": {
+      "quarantine_dir": "./quarantine",
+      "audit_logs": "./audit-logs",
+      "yara_rules": "./yara-rules"
     },
+    "clamav": { "enabled": true, "scan_timeout": 300 },
     "ml_detection": {
       "enabled": true,
-      "model_path": "ml-detection/models/malware_model.pkl",
-      "threshold": 0.85
+      "models": {
+        "pe_malware": { "enabled": true, "model_path": "./ml-detection/models/pe_detector.h5", "threshold": 0.85 },
+        "random_forest": { "enabled": true, "model_path": "./ml-detection/models/rf_classifier.pkl", "threshold": 0.9 }
+      }
     },
     "yara": {
       "enabled": true,
-      "rules_directory": "yara-rules/yara-rules-repo",
-      "fast_mode": false,
-      "max_rules_per_category": 15
+      "rules_repo": "https://github.com/Yara-Rules/rules",
+      "rule_categories": ["malware","antidebug_antivm","crypto","packer","exploit_kit","webshell"]
     },
-    "virustotal": {
-      "enabled": false,
-      "api_key": "",
-      "rate_limit": 4
-    },
-    "quarantine": {
-      "enabled": true,
-      "directory": "quarantine",
-      "auto_quarantine": true,
-      "encryption": true
-    }
+    "virustotal": { "enabled": false, "api_key": "YOUR_API_KEY_HERE", "rate_limit": 4 },
+    "hybrid_analysis": { "enabled": true, "api_key": "REPLACE_ME", "default_environment": "win10_64" },
+    "sandbox": { "enabled": true, "type": "docker", "timeout": 300 },
+    "quarantine": { "auto_quarantine": true, "encryption": true },
+    "audit_logging": { "enabled": true, "format": "json" },
+    "alerts": { "enabled": true }
   }
 }
 ```
@@ -302,37 +323,27 @@ Suspicious score calculated from:
 - 31-59: Suspicious
 - 60-100: Malware
 
-### Audit Trail
+### Audit Trail (optional)
 
-Every scan is logged with:
-- Timestamp
-- File hash (SHA256)
-- Scan results
-- User/system context
-- Cryptographic chain linking (tamper-proof)
+Config fields for audit logging are provided, but the bundled scanners do not currently persist audit records. If you wire in an audit backend, log entries should include timestamp, SHA256, scan results, and system context; the intended storage path is `audit-logs/`.
 
-Logs stored in: `audit-logs/audit_trail.json`
+## Cloud Services & Privacy
+
+- **VirusTotal**: Only hashes are sent. Enable by setting `virustotal.enabled=true` and adding your API key.
+- **Hybrid Analysis**: The enhanced detector can upload samples for sandboxing. This sends the full file to a third-party service—use only with explicit approval and replace the placeholder API key in `config.json`.
 
 ## Testing
 
-### Generate Test Samples
+### Quick Sanity Check
 
 ```bash
-python scripts/create_test_samples.py
+python scripts/enhanced_detector.py --file path/to/sample --format json --config config.json
 ```
 
-Creates 8 test files:
-- 3 benign (text, Python script, fake PE)
-- 4 suspicious (malicious patterns, dangerous imports)
-- 1 EICAR test virus (may be quarantined by antivirus)
+### Regression/Smoke Tests
 
-### Run Full Pipeline Test
-
-```bash
-python scripts/run_full_pipeline_test.py
-```
-
-Runs integrated detector on all test samples and generates summary report.
+- `python scripts/test_enhanced_detector.py` — runs canned checks for false-positive fixes and multi-format handling. Adjust sample paths in the script as needed.
+- `python scripts/run_full_pipeline_test.py` — exercises the integrated detector against files in `test-samples/` if present (script defaults to `../config.json`; edit the script if you store the config elsewhere).
 
 ## Troubleshooting
 
